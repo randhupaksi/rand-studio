@@ -1,0 +1,18 @@
+@theme inline {
+  --color-ink: var(--ink);
+  --color-plum: var(--plum);
+  --color-plum-deep: var(--plum-2);
+  --color-violet: var(--violet);
+  --color-violet-bright: var(--violet-bright);
+  --color-paper: var(--paper);
+  --color-paper-bright: var(--paper-2);
+  --color-lime: var(--lime);
+  --color-coral: var(--coral);
+  --color-pink: var(--pink);
+  --color-blue: var(--blue);
+  --color-studio-white: var(--white);
+  --color-muted: var(--muted);
+  --color-paper-muted: var(--paper-muted);
+  --font-sans: var(--sans);
+  --font-serif: var(--serif);
+}
