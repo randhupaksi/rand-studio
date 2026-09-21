@@ -7,7 +7,7 @@ export function HomeHero() {
     <section className="home-hero section-pad">
       <div className="hero-copy">
         <p className="eyebrow" data-hero-reveal>Independent digital product studio</p>
-        <h1 data-hero-reveal><span>A clearer home for</span> <em>work worth sharing.</em></h1>
+        <h1 data-hero-reveal><span>Your work,</span> <em>Made clear.</em></h1>
         <p className="hero-intro" data-hero-reveal>RandStudio shapes your story, services, and selected work into a personal website that feels considered, communicates clearly, and is ready to use.</p>
         <div className="hero-actions" data-hero-reveal>
           <ButtonLink to="/brief">Start a project</ButtonLink>
