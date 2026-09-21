@@ -8,14 +8,14 @@ export function SiteFooter() {
     <footer className="site-footer">
       <div className="footer-lead">
         <p className="eyebrow">A clearer place for your work</p>
-        <h2>Ready when your ideas are.</h2>
+        <h2>Ready when your ideas are?</h2>
         <Link className="text-link on-dark" to="/brief">Start with a short brief <ArrowRight size={18} /></Link>
       </div>
       <div className="footer-grid">
         <BrandMark />
         <p>Independent digital product studio for personal websites, portfolios, and focused landing pages.</p>
         <nav aria-label="Footer navigation">
-          {navigation.slice(0, 4).map((item) => <Link key={item.to} to={item.to}>{item.label}</Link>)}
+          {navigation.map((item) => <Link key={item.to} to={item.to}>{item.label}</Link>)}
         </nav>
         <p className="footer-meta">Built with care by Randhu<br />Indonesia - available remotely</p>
       </div>

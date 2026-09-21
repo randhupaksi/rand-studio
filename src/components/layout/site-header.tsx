@@ -1,5 +1,5 @@
 import { ArrowRight, Menu, X } from 'lucide-react'
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
 import { navigation } from '@/data/navigation'
 import { BrandMark } from '@/components/ui/brand-mark'
@@ -7,11 +7,24 @@ import { BrandMark } from '@/components/ui/brand-mark'
 export function SiteHeader() {
   const [open, setOpen] = useState(false)
   const location = useLocation()
+  const menuButtonRef = useRef<HTMLButtonElement>(null)
 
   useEffect(() => setOpen(false), [location.pathname])
   useEffect(() => {
     document.body.classList.toggle('nav-open', open)
     return () => document.body.classList.remove('nav-open')
+  }, [open])
+  useEffect(() => {
+    if (!open) return
+
+    const closeOnEscape = (event: KeyboardEvent) => {
+      if (event.key !== 'Escape') return
+      setOpen(false)
+      menuButtonRef.current?.focus()
+    }
+
+    window.addEventListener('keydown', closeOnEscape)
+    return () => window.removeEventListener('keydown', closeOnEscape)
   }, [open])
 
   return (
@@ -24,6 +37,7 @@ export function SiteHeader() {
         </nav>
         <Link className="button button-lime header-cta" to="/brief">Start a project <ArrowRight size={17} /></Link>
         <button
+          ref={menuButtonRef}
           className="menu-toggle"
           type="button"
           onClick={() => setOpen(!open)}
@@ -34,7 +48,7 @@ export function SiteHeader() {
           {open ? <X /> : <Menu />}
         </button>
       </div>
-      <div id="mobile-menu" className={`mobile-menu ${open ? 'is-open' : ''}`} aria-hidden={!open}>
+      <div id="mobile-menu" className={`mobile-menu ${open ? 'is-open' : ''}`} aria-hidden={!open} inert={!open}>
         <nav aria-label="Mobile navigation">
           <NavLink to="/">Home</NavLink>
           {navigation.map((item) => <NavLink key={item.to} to={item.to}>{item.label}</NavLink>)}
