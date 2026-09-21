@@ -12,7 +12,7 @@ export function ProblemSection() {
       <SectionIntro
         index="01"
         eyebrow="The actual problem"
-        title={<>Your work is not unclear.<br /><em>Its presentation is.</em></>}
+        title={<>Your work is not unclear<br /><em>Its presentation is</em></>}
         copy="Scattered links, unfinished case studies, and generic profiles make good work harder to understand than it should be."
       />
       <div className="problem-list">

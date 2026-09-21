@@ -7,7 +7,7 @@ import { services } from '@/data/services'
 export function ServicesSection() {
   return (
     <section className="services-home section-pad">
-      <SectionIntro index="02" eyebrow="Ways to work together" invert title={<>Start where you are.<br /><em>Build what you need.</em></>} copy="A focused set of services for turning raw material into a useful, memorable online presence." />
+      <SectionIntro index="02" eyebrow="Ways to work together" invert title={<>Start where you are<br /><em>Build what you need</em></>} copy="A focused set of services for turning raw material into a useful, memorable online presence." />
       <div className="service-rows">
         {services.slice(0, 3).map((service) => (
           <Link to="/services" className={`service-row accent-${service.accent}`} key={service.title} data-reveal>
