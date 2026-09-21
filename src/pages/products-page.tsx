@@ -15,14 +15,14 @@ export function ProductsPage() {
         <div data-reveal><ProductPreview /></div>
         <div className="product-page-copy">
           <p className="eyebrow">One system, many stories</p>
-          <h2>Designed to be personalized, not merely recolored</h2>
+          <h2>Designed to be personalized not simply recolored</h2>
           <p>The structure supports freelancers, fresh graduates, and creative professionals while keeping the story, selected work, and contact direction specific to each person.</p>
           <ul><li><Check size={18} />Editorial personal homepage</li><li><Check size={18} />Work and case-study routes</li><li><Check size={18} />Responsive navigation and motion</li><li><Check size={18} />Guided project brief flow</li></ul>
           {external ? <a className="button button-outline" href={randFolioUrl} target="_blank" rel="noreferrer">View live product <ExternalLink size={17} /></a> : <ButtonLink to="/brief" tone="outline">Ask about RandFolio</ButtonLink>}
         </div>
       </section>
       <section className="persona-strip section-pad">
-        <SectionIntro index="01" eyebrow="Flexible by design" invert title={<>Same foundation.<br /><em>Different emphasis.</em></>} />
+        <SectionIntro index="01" eyebrow="Flexible by design" invert title={<>Same foundation<br /><em>Different emphasis</em></>} />
         <div className="persona-grid">{personaDirections.map(({ initials, title, copy }, index) => <article key={initials} data-reveal><span>0{index + 1}</span><div>{initials}</div><h3>{title}</h3><p>{copy}</p></article>)}</div>
       </section>
       <section className="license-section section-pad paper-section">

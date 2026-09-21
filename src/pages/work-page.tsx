@@ -6,7 +6,7 @@ import { proofPoints } from '@/data/proof'
 export function WorkPage() {
   return (
     <>
-      <PageHero eyebrow="Work and proof" title={<>See what exists.<br /><em>Not what is implied.</em></>} intro="RandStudio is beginning with visible product craft and an open process. Client outcomes will only be published with accurate context and permission." />
+      <PageHero eyebrow="Work and proof" title={<>See what exists<br /><em>Not what is implied</em></>} intro="RandStudio is beginning with visible product craft and an open process. Client outcomes will only be published with accurate context and permission." />
       <section className="work-primary section-pad paper-section">
         <div className="work-index">01 / PRODUCT SYSTEM</div>
         <div className="work-copy" data-reveal><p>RandFolio</p><h2>A portfolio product built to hold different kinds of ambition</h2><p>Brand direction, content model, responsive layouts, motion, navigation, multiple presentation routes, and a static brief flow developed as one system.</p><ButtonLink to="/products" tone="outline">View product details</ButtonLink></div>

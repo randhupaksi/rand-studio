@@ -18,7 +18,7 @@ export function ServicesPage() {
         ))}
       </section>
       <section className="scope-note section-pad violet-section">
-        <SectionIntro eyebrow="Clear before committed" invert title={<>A recommendation first.<br /><em>A proposal second.</em></>} copy="Pricing follows the real scope rather than a vague promise. Your brief helps identify the smallest useful engagement." />
+        <SectionIntro eyebrow="Clear before committed" invert title={<>A recommendation first<br /><em>A proposal second</em></>} copy="Pricing follows the real scope rather than a vague promise. Your brief helps identify the smallest useful engagement." />
         <ButtonLink to="/brief" tone="paper">Share your project</ButtonLink>
       </section>
     </>
