@@ -1,32 +1,54 @@
-# React + TypeScript + Vite
+# RandStudio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+RandStudio is an independent digital product studio website for presenting services, the RandFolio product, visible work, studio principles, FAQs, and a static project-brief flow.
 
-Currently, two official plugins are available:
+## Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- React 19 and TypeScript
+- Vite 8
+- React Router
+- Tailwind CSS 4 with semantic design tokens
+- GSAP and Lenis for motion and smooth scrolling
+- Lucide React for icons
 
-## React Compiler
+## Architecture
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```text
+src/
+├── components/
+│   ├── common/       Route-wide behavior wrappers
+│   ├── layout/       Header, footer, and root layout
+│   ├── sections/     Page and feature sections
+│   └── ui/           Reusable presentational primitives
+├── data/             Centralized studio content
+├── hooks/            Page behavior and motion hooks
+├── lib/              Framework-agnostic utilities
+├── pages/            Route composition only
+├── styles/           Design-system tokens
+└── types/            Shared content contracts
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+Dependency flow stays one-way: pages compose sections, sections use shared UI and data, and shared modules do not import route code.
+
+The existing `src/index.css` remains the visual compatibility layer. `src/globals.css` activates Tailwind and design-system tokens first, then loads that stylesheet last to preserve the established interface exactly while future work migrates incrementally.
+
+## Development
+
+```bash
+npm install
+npm run dev
+```
+
+## Validation
+
+```bash
+npm run lint
+npm run build
+```
+
+Optional environment variables:
+
+```env
+VITE_CONTACT_EMAIL=hello@example.com
+VITE_RANDFOLIO_URL=https://example.com
+```
