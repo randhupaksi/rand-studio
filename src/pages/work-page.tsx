@@ -27,7 +27,7 @@ export function WorkPage() {
             navigation, multiple presentation routes, and a static brief flow
             developed as one system.
           </p>
-          <ButtonLink to="/products" tone="outline">
+          <ButtonLink to="/products" tone="outline" reveal>
             View product details
           </ButtonLink>
         </div>
@@ -54,7 +54,7 @@ export function WorkPage() {
           Founding projects, decisions, and outcomes will be documented here
           when they are real and appropriate to share.
         </p>
-        <ButtonLink to="/brief" tone="paper">
+        <ButtonLink to="/brief" tone="paper" reveal>
           Build the next one
         </ButtonLink>
       </section>

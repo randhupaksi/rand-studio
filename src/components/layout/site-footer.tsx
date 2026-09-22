@@ -7,9 +7,9 @@ export function SiteFooter() {
   return (
     <footer className="site-footer">
       <div className="footer-lead">
-        <p className="eyebrow">A clearer place for your work</p>
-        <h2>Ready when your ideas are?</h2>
-        <Link className="text-link on-dark" to="/brief">
+        <p className="eyebrow" data-cta-reveal>A clearer place for your work</p>
+        <h2 data-cta-reveal>Ready when your ideas are?</h2>
+        <Link className="text-link on-dark" data-cta-reveal to="/brief">
           Start with a short brief <ArrowRight size={18} />
         </Link>
       </div>

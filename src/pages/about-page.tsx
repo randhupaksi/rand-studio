@@ -75,7 +75,7 @@ export function AboutPage() {
             people move from scattered material to a website they can
             confidently send.
           </p>
-          <ButtonLink to="/brief" tone="paper">
+          <ButtonLink to="/brief" tone="paper" reveal>
             Tell me what you are building
           </ButtonLink>
         </div>

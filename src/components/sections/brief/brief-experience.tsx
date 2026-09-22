@@ -208,7 +208,7 @@ export function BriefExperience() {
               />
             </label>
           </div>
-          <button className="button button-lime form-submit" type="submit">
+          <button className="button button-lime form-submit" data-cta-reveal type="submit">
             Prepare my brief <Send size={17} />
           </button>
           <p className="form-note" id="brief-privacy-note">

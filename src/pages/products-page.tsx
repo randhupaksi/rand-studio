@@ -62,6 +62,7 @@ export function ProductsPage() {
           {external ? (
             <a
               className="button button-outline"
+              data-cta-reveal
               href={randFolioUrl}
               target="_blank"
               rel="noreferrer"
@@ -69,7 +70,7 @@ export function ProductsPage() {
               View live product <ExternalLink size={17} />
             </a>
           ) : (
-            <ButtonLink to="/brief" tone="outline">
+            <ButtonLink to="/brief" tone="outline" reveal>
               Ask about RandFolio
             </ButtonLink>
           )}

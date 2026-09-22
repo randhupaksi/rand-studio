@@ -53,7 +53,7 @@ export function FaqPage() {
           }
           copy="Describe the situation and RandStudio will recommend the most sensible starting point."
         />
-        <ButtonLink to="/brief" tone="paper">
+        <ButtonLink to="/brief" tone="paper" reveal>
           Start a brief
         </ButtonLink>
       </section>

@@ -12,9 +12,9 @@ export function ServicesPage() {
         eyebrow="Services"
         title={
           <>
-            Websites built around
+            Websites built with
             <br />
-            <em>what your work needs next</em>
+            <em>clear direction</em>
           </>
         }
         intro="Start with a focused portfolio foundation, shape a more personal direction, or bring an existing website closer to launch."
@@ -87,7 +87,7 @@ export function ServicesPage() {
           }
           copy="Pricing follows the real scope rather than a vague promise. Your brief helps identify the smallest useful engagement."
         />
-        <ButtonLink to="/brief" tone="paper">
+        <ButtonLink to="/brief" tone="paper" reveal>
           Share your project
         </ButtonLink>
       </section>
