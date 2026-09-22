@@ -35,6 +35,9 @@ export function SiteHeader() {
       <div className="nav-shell">
         <BrandMark />
         <nav className="desktop-nav" aria-label="Primary navigation">
+          <NavLink to="/" end>
+            Home
+          </NavLink>
           {navigation.map((item) => (
             <NavLink key={item.to} to={item.to}>
               {item.label}
