@@ -1,7 +1,7 @@
-import { ArrowRight } from 'lucide-react'
-import { Link } from 'react-router-dom'
-import { navigation } from '@/data/navigation'
-import { BrandMark } from '@/components/ui/brand-mark'
+import { ArrowRight } from "lucide-react";
+import { Link } from "react-router-dom";
+import { navigation } from "@/data/navigation";
+import { BrandMark } from "@/components/ui/brand-mark";
 
 export function SiteFooter() {
   return (
@@ -9,16 +9,29 @@ export function SiteFooter() {
       <div className="footer-lead">
         <p className="eyebrow">A clearer place for your work</p>
         <h2>Ready when your ideas are?</h2>
-        <Link className="text-link on-dark" to="/brief">Start with a short brief <ArrowRight size={18} /></Link>
+        <Link className="text-link on-dark" to="/brief">
+          Start with a short brief <ArrowRight size={18} />
+        </Link>
       </div>
       <div className="footer-grid">
         <BrandMark />
-        <p>Independent digital product studio for personal websites, portfolios, and focused landing pages.</p>
+        <p>
+          Independent digital product studio for personal websites, portfolios,
+          and focused landing pages.
+        </p>
         <nav aria-label="Footer navigation">
-          {navigation.map((item) => <Link key={item.to} to={item.to}>{item.label}</Link>)}
+          {navigation.map((item) => (
+            <Link key={item.to} to={item.to}>
+              {item.label}
+            </Link>
+          ))}
         </nav>
-        <p className="footer-meta">Built with care by Randhu<br />Indonesia - available remotely</p>
+        <p className="footer-meta">
+          Built with care by Randhu
+          <br />
+          Indonesia - available remotely
+        </p>
       </div>
     </footer>
-  )
+  );
 }
