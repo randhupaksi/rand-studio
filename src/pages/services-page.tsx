@@ -12,8 +12,9 @@ export function ServicesPage() {
         eyebrow="Services"
         title={
           <>
-            Websites built with
+            Built with
             <br />
+            {" "}
             <em>clear direction</em>
           </>
         }
