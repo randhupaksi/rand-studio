@@ -1,4 +1,4 @@
-import { Check } from "lucide-react";
+import { ArrowRight, Check } from "lucide-react";
 import { ButtonLink } from "@/components/ui/button-link";
 import { PageHero } from "@/components/ui/page-hero";
 import { SectionIntro } from "@/components/ui/section-intro";
@@ -8,16 +8,44 @@ export function ServicesPage() {
   return (
     <>
       <PageHero
+        className="services-page-hero"
         eyebrow="Services"
         title={
           <>
-            Support shaped around
+            Websites built around
             <br />
-            <em>the next useful step</em>
+            <em>what your work needs next</em>
           </>
         }
-        intro="From a focused template setup to a custom website, each engagement begins with clarity about what the site needs to do."
-        aside="Scope, ownership, revisions, timing, and launch support are agreed before production begins."
+        intro="Start with a focused portfolio foundation, shape a more personal direction, or bring an existing website closer to launch."
+        actions={
+          <div className="page-hero-actions__row">
+            <ButtonLink to="/brief">Start a project</ButtonLink>
+            <ButtonLink to="/products" tone="outline">Explore RandFolio</ButtonLink>
+          </div>
+        }
+        aside={
+          <div className="service-hero-map">
+            <div className="service-hero-map__intro">
+              <span>Ways to work together</span>
+              <p>Start with the level of direction your website actually needs.</p>
+            </div>
+            {[
+              ["01", "Template setup", "Make RandFolio feel like yours"],
+              ["02", "Custom website", "Shape a clearer digital presence"],
+              ["03", "Website strategy", "Turn scattered ideas into a useful plan"],
+            ].map(([number, title, description]) => (
+              <div className="service-hero-map__item" data-hero-reveal key={number}>
+                <span>{number}</span>
+                <div>
+                  <strong>{title}</strong>
+                  <p>{description}</p>
+                </div>
+                <ArrowRight aria-hidden="true" size={16} />
+              </div>
+            ))}
+          </div>
+        }
       />
       <section className="service-catalog section-pad paper-section">
         {services.map((service) => (
