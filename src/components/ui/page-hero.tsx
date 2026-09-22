@@ -1,17 +1,19 @@
-import type { ReactNode } from 'react'
+import type { ReactNode } from "react";
 
 interface PageHeroProps {
-  eyebrow: string
-  title: ReactNode
-  intro: string
-  aside?: string
+  eyebrow: string;
+  title: ReactNode;
+  intro: string;
+  aside?: string;
 }
 
 export function PageHero({ eyebrow, title, intro, aside }: PageHeroProps) {
   return (
     <section className="page-hero section-pad">
       <div>
-        <p className="eyebrow" data-hero-reveal>{eyebrow}</p>
+        <p className="eyebrow" data-hero-reveal>
+          {eyebrow}
+        </p>
         <h1 data-hero-reveal>{title}</h1>
       </div>
       <div className="page-hero-copy" data-hero-reveal>
@@ -19,5 +21,5 @@ export function PageHero({ eyebrow, title, intro, aside }: PageHeroProps) {
         {aside && <span>{aside}</span>}
       </div>
     </section>
-  )
+  );
 }
