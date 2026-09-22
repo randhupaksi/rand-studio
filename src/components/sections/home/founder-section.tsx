@@ -18,7 +18,7 @@ export function FounderSection() {
             together - so the website does not lose its purpose between
             handoffs.
           </p>
-          <Link className="text-link on-dark" to="/about">
+          <Link className="text-link on-dark" data-cta-reveal to="/about">
             About the studio <ArrowRight size={18} />
           </Link>
         </div>

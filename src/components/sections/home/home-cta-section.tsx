@@ -11,11 +11,11 @@ export function HomeCtaSection() {
         <br />
         <em>We will find the shape</em>
       </h2>
-      <div data-reveal>
-        <ButtonLink to="/brief" tone="paper">
+      <div>
+        <ButtonLink to="/brief" tone="paper" reveal>
           Start your brief
         </ButtonLink>
-        <p>No polished brief required. Honest context is enough.</p>
+        <p data-reveal>No polished brief required. Honest context is enough.</p>
       </div>
     </section>
   );

@@ -26,7 +26,7 @@ export function ProofSection() {
           </article>
         ))}
       </div>
-      <ButtonLink to="/work" tone="outline">
+      <ButtonLink to="/work" tone="outline" reveal>
         See the proof
       </ButtonLink>
     </section>

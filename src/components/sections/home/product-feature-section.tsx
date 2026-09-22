@@ -29,7 +29,7 @@ export function ProductFeatureSection() {
             <span>03</span> Personalization and launch path
           </p>
         </div>
-        <ButtonLink to="/products" tone="outline">
+        <ButtonLink to="/products" tone="outline" reveal>
           Explore the product
         </ButtonLink>
       </div>

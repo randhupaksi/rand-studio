@@ -35,7 +35,7 @@ export function ServicesSection() {
           </Link>
         ))}
       </div>
-      <ButtonLink to="/services" tone="paper">
+      <ButtonLink to="/services" tone="paper" reveal>
         See every service
       </ButtonLink>
     </section>
