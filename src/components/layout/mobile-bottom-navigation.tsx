@@ -93,7 +93,7 @@ export function MobileBottomNavigation() {
   }, [resolvedActiveIndex]);
 
   return (
-    <nav ref={navigationRef} aria-label="Primary mobile navigation" className="mobile-bottom-navigation">
+    <nav ref={navigationRef} aria-label="Navigasi mobile utama" className="mobile-bottom-navigation">
       <div className="mobile-bottom-navigation__frame">
         <svg aria-hidden="true" className="mobile-bottom-navigation__svg" viewBox={`0 0 ${NAVIGATION_VIEWBOX_WIDTH} ${NAVIGATION_VIEWBOX_HEIGHT}`} preserveAspectRatio="none">
           <path d={navigationFramePath} fill="var(--plum-2)" stroke="var(--line)" strokeWidth="2" vectorEffect="non-scaling-stroke" />

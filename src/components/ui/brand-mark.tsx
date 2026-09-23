@@ -6,7 +6,7 @@ export function BrandMark({ className }: { className?: string }) {
     <Link
       className={cn("brand", className)}
       to="/"
-      aria-label="RandStudio home"
+      aria-label="Home RandStudio"
     >
       <span className="brand-mark">R</span>
       <span>RandStudio</span>

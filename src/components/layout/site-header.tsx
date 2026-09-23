@@ -30,11 +30,11 @@ export function SiteHeader() {
   return (
     <header className="site-header">
       <a className="skip-link" href="#main-content">
-        Skip to content
+        Lewati ke konten
       </a>
       <div className="nav-shell">
         <BrandMark />
-        <nav className="desktop-nav" aria-label="Primary navigation">
+        <nav className="desktop-nav" aria-label="Navigasi utama">
           <NavLink to="/" end>
             Home
           </NavLink>
@@ -45,7 +45,7 @@ export function SiteHeader() {
           ))}
         </nav>
         <Link className="button button-lime header-cta" to="/brief">
-          Start a project <ArrowRight size={17} />
+          Mulai project <ArrowRight size={17} />
         </Link>
         <button
           ref={menuButtonRef}
@@ -54,7 +54,7 @@ export function SiteHeader() {
           onClick={() => setOpen(!open)}
           aria-expanded={open}
           aria-controls="mobile-menu"
-          aria-label={open ? "Close navigation" : "Open navigation"}
+          aria-label={open ? "Tutup navigasi" : "Buka navigasi"}
         >
           {open ? <X /> : <Menu />}
         </button>
@@ -65,7 +65,7 @@ export function SiteHeader() {
         aria-hidden={!open}
         inert={!open}
       >
-        <nav aria-label="Mobile navigation">
+        <nav aria-label="Navigasi mobile">
           <NavLink to="/">Home</NavLink>
           {navigation.map((item) => (
             <NavLink key={item.to} to={item.to}>
@@ -74,7 +74,7 @@ export function SiteHeader() {
           ))}
         </nav>
         <Link className="button button-lime" to="/brief">
-          Start a project <ArrowRight size={18} />
+          Mulai project <ArrowRight size={18} />
         </Link>
       </div>
     </header>
