@@ -9,16 +9,17 @@ export function ServicesSection() {
     <section className="services-home section-pad">
       <SectionIntro
         index="02"
-        eyebrow="Ways to work together"
+        eyebrow="Cara kita bisa bekerja sama"
         invert
         title={
           <>
-            Start where you are
+            Mulai dari sini
             <br />
-            <em>Build what you need</em>
+            {" "}
+            <em>Bangun yang dibutuhkan</em>
           </>
         }
-        copy="A focused set of services for turning raw material into a useful, memorable online presence."
+        copy="Layanan yang fokus untuk mengubah bahan mentah menjadi online presence yang berguna dan mudah diingat."
       />
       <div className="service-rows">
         {services.slice(0, 3).map((service) => (
@@ -36,7 +37,7 @@ export function ServicesSection() {
         ))}
       </div>
       <ButtonLink to="/services" tone="paper" reveal>
-        See every service
+        Lihat semua layanan
       </ButtonLink>
     </section>
   );

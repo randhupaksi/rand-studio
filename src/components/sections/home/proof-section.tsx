@@ -7,15 +7,16 @@ export function ProofSection() {
     <section className="proof-section section-pad paper-section">
       <SectionIntro
         index="05"
-        eyebrow="Proof without theatre"
+        eyebrow="Bukti tanpa drama"
         title={
           <>
-            Inspect the work
+            Lihat yang nyata
             <br />
-            <em>Understand the thinking</em>
+            {" "}
+            <em>Pahami cara kerjanya</em>
           </>
         }
-        copy="No invented clients or inflated results. Start with what can actually be seen, explored, and discussed."
+        copy="Tidak ada client fiktif atau hasil yang dibesar-besarkan. Kita mulai dari hal yang benar-benar bisa dilihat, dijelajahi, dan dibicarakan."
       />
       <div className="proof-grid">
         {proofPoints.map((point) => (
@@ -27,7 +28,7 @@ export function ProofSection() {
         ))}
       </div>
       <ButtonLink to="/work" tone="outline" reveal>
-        See the proof
+        Lihat buktinya
       </ButtonLink>
     </section>
   );

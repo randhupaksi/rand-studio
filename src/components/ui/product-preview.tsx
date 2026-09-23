@@ -5,7 +5,7 @@ export function ProductPreview({ compact = false }: { compact?: boolean }) {
     <div
       className={cn("product-preview", compact && "is-compact")}
       role="img"
-      aria-label="Stylized preview of the RandFolio product"
+      aria-label="Preview bergaya dari produk RandFolio"
     >
       <div className="browser-bar">
         <i />
@@ -19,14 +19,14 @@ export function ProductPreview({ compact = false }: { compact?: boolean }) {
       </div>
       <div className="preview-body">
         <p>INDEPENDENT CREATIVE</p>
-        <p className="preview-title">A home for work worth remembering</p>
+        <p className="preview-title">Ruang untuk karya yang layak diingat</p>
         <div className="preview-card">
           <span>THE RANDFOLIO METHOD</span>
-          <strong>Your work, made clear</strong>
+          <strong>Karyamu makin jelas</strong>
         </div>
       </div>
       <div className="preview-note">
-        <span /> One coherent system
+        <span /> Satu sistem yang utuh
       </div>
     </div>
   );

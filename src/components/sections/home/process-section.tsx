@@ -6,16 +6,17 @@ export function ProcessSection() {
     <section className="process-section section-pad violet-section">
       <SectionIntro
         index="04"
-        eyebrow="A practical process"
+        eyebrow="Proses yang terarah"
         invert
         title={
           <>
-            Less mystery
+            Lebih sedikit ragu
             <br />
-            <em>More momentum</em>
+            {" "}
+            <em>Lebih cepat melangkah</em>
           </>
         }
-        copy="The process keeps decisions visible and gives every stage a reason to exist."
+        copy="Prosesnya membuat setiap keputusan terlihat dan setiap tahap punya alasan yang jelas."
       />
       <div className="process-grid">
         {process.map((step) => (

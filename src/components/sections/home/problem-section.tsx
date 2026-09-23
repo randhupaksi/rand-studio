@@ -2,16 +2,16 @@ import { SectionIntro } from "@/components/ui/section-intro";
 
 const problems = [
   [
-    "A blank page",
-    "You know the work, but not how to turn it into a focused website story.",
+    "Halaman yang masih kosong",
+    "Kamu tahu karyamu, tetapi belum tahu cara mengubahnya menjadi cerita website yang fokus.",
   ],
   [
-    "Too much to explain",
-    "Everything feels important, so visitors are left to find the signal themselves.",
+    "Terlalu banyak yang ingin dijelaskan",
+    "Semuanya terasa penting, sehingga pengunjung harus mencari intinya sendiri.",
   ],
   [
-    "A site that never ships",
-    "Design, copy, technology, and launch become four separate problems.",
+    "Website yang tidak kunjung launch",
+    "Design, copy, teknologi, dan launch berubah menjadi empat masalah yang terpisah.",
   ],
 ];
 
@@ -20,15 +20,16 @@ export function ProblemSection() {
     <section className="problem-section section-pad paper-section" id="why">
       <SectionIntro
         index="01"
-        eyebrow="The actual problem"
+        eyebrow="Masalah sebenarnya"
         title={
           <>
-            Your work is not unclear
+            Karyamu sudah jelas
             <br />
-            <em>Its presentation is</em>
+            {" "}
+            <em>Tampilkan lebih tepat</em>
           </>
         }
-        copy="Scattered links, unfinished case studies, and generic profiles make good work harder to understand than it should be."
+        copy="Link yang tersebar, case study yang belum selesai, dan profile yang generik membuat karya bagus lebih sulit dipahami dari yang seharusnya."
       />
       <div className="problem-list">
         {problems.map(([title, copy], index) => (

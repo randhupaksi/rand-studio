@@ -5,21 +5,21 @@ export function FounderSection() {
   return (
     <section className="founder-section section-pad">
       <p className="eyebrow" data-reveal>
-        Founder-led by design
+        Dipimpin langsung oleh founder
       </p>
       <div className="founder-grid">
         <h2 data-reveal>
-          One line of thinking from the first question to the final detail
+          Satu cara berpikir dari pertanyaan pertama sampai detail terakhir
         </h2>
         <div data-reveal>
           <p>
-            RandStudio is built by Randhu as an independent, frontend-led
-            studio. Strategy, interface decisions, and implementation stay close
-            together - so the website does not lose its purpose between
-            handoffs.
+            RandStudio dibangun oleh Randhu sebagai studio independen yang
+            frontend-led. Strategy, keputusan interface, dan implementation
+            tetap berdekatan supaya website-mu tidak kehilangan tujuan di tengah
+            proses handoff.
           </p>
           <Link className="text-link on-dark" data-cta-reveal to="/about">
-            About the studio <ArrowRight size={18} />
+            Kenali studionya <ArrowRight size={18} />
           </Link>
         </div>
       </div>

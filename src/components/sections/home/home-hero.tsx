@@ -7,34 +7,34 @@ export function HomeHero() {
     <section className="home-hero section-pad">
       <div className="hero-copy">
         <p className="eyebrow" data-hero-reveal>
-          Independent digital product studio
+          Studio digital independen
         </p>
         <h1 data-hero-reveal>
           <span>Your work</span> <em>Made clear</em>
         </h1>
         <p className="hero-intro" data-hero-reveal>
-          RandStudio shapes your story, services, and selected work into a
-          personal website that feels considered, communicates clearly, and is
-          ready to use.
+          RandStudio membantu menyusun cerita, layanan, dan karya pilihanmu
+          menjadi website personal yang terasa matang, mudah dipahami, dan siap
+          dipakai.
         </p>
         <div className="hero-actions" data-hero-reveal>
-          <ButtonLink to="/brief">Start a project</ButtonLink>
+          <ButtonLink to="/brief">Mulai project</ButtonLink>
           <ButtonLink to="/products" tone="outline">
-            Explore RandFolio
+            Jelajahi RandFolio
           </ButtonLink>
         </div>
       </div>
       <div className="hero-stage" data-hero-reveal>
         <div className="stage-label">
           <span>01</span>
-          <span>Flagship product</span>
+          <span>Produk utama</span>
         </div>
         <ProductPreview compact />
-        <div className="hero-orbit orbit-a">Clear direction</div>
-        <div className="hero-orbit orbit-b">Built to adapt</div>
+        <div className="hero-orbit orbit-a">Arah yang jelas</div>
+        <div className="hero-orbit orbit-b">Siap menyesuaikan</div>
       </div>
       <a className="scroll-cue" data-hero-reveal href="#why">
-        <span>Why it matters</span>
+        <span>Kenapa ini penting</span>
         <ArrowDownRight size={18} />
       </a>
     </section>
