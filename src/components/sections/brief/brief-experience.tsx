@@ -15,11 +15,11 @@ const initialBrief: BriefData = {
 };
 
 const processSteps = [
-  ["01", "Your context is reviewed for fit and scope."],
-  ["02", "You receive a recommended direction or a clarification request."],
+  ["01", "Konteksmu akan ditinjau berdasarkan kecocokan dan scope."],
+  ["02", "Kamu akan menerima rekomendasi arah atau pertanyaan klarifikasi."],
   [
     "03",
-    "Scope, fee, revisions, ownership, and timing are agreed before work.",
+    "Scope, fee, revisi, ownership, dan timing disepakati sebelum pekerjaan dimulai.",
   ],
 ];
 
@@ -61,11 +61,11 @@ export function BriefExperience() {
   );
   const summary = useMemo(
     () =>
-      `RANDSTUDIO PROJECT BRIEF\n\nName: ${data.name}\nEmail: ${data.email}\nProject: ${data.projectType}\nPreferred timeline: ${data.timeline || "Flexible / not sure yet"}\nBudget context: ${data.budget || "Not provided"}\n\nWhat the website should help with:\n${data.goal}\n\nWho it should speak to:\n${data.audience}\n\nAvailable material:\n${data.material || "Not provided yet"}`,
+      `BRIEF PROJECT RANDSTUDIO\n\nNama: ${data.name}\nEmail: ${data.email}\nProject: ${data.projectType}\nTimeline pilihan: ${data.timeline || "Fleksibel / belum yakin"}\nKonteks budget: ${data.budget || "Belum diisi"}\n\nWebsite ini perlu membantu:\n${data.goal}\n\nWebsite ini berbicara kepada:\n${data.audience}\n\nMaterial yang tersedia:\n${data.material || "Belum tersedia"}`,
     [data],
   );
   const mailto = studioEmail
-    ? `mailto:${studioEmail}?subject=${encodeURIComponent(`Project brief from ${data.name}`)}&body=${encodeURIComponent(summary)}`
+    ? `mailto:${studioEmail}?subject=${encodeURIComponent(`Project brief dari ${data.name}`)}&body=${encodeURIComponent(summary)}`
     : undefined;
 
   const update = (key: keyof BriefData, value: string) =>
@@ -87,7 +87,7 @@ export function BriefExperience() {
   return (
     <section className="brief-layout section-pad paper-section">
       <aside className="brief-rail">
-        <p className="eyebrow">What happens next</p>
+        <p className="eyebrow">Apa yang terjadi berikutnya</p>
         {processSteps.map(([number, text]) => (
           <div key={number}>
             <span>{number}</span>
@@ -95,7 +95,7 @@ export function BriefExperience() {
           </div>
         ))}
         <small>
-          No passwords, private credentials, or confidential client data.
+          Tidak perlu password, credential pribadi, atau data client yang rahasia.
         </small>
       </aside>
       {!submitted ? (
@@ -107,18 +107,18 @@ export function BriefExperience() {
           <div className="form-heading">
             <span>01 / 03</span>
             <div>
-              <h2>About you</h2>
-              <p>A little context makes the recommendation more useful.</p>
+              <h2>Tentang kamu</h2>
+              <p>Semakin jelas konteksnya, semakin berguna rekomendasinya.</p>
             </div>
           </div>
           <div className="field-row">
             <label>
-              Your name
+              Namamu
               <input
                 required
                 value={data.name}
                 onChange={(event) => update("name", event.target.value)}
-                placeholder="How should we address you?"
+                placeholder="Kamu ingin dipanggil apa?"
               />
             </label>
             <label>
@@ -133,86 +133,86 @@ export function BriefExperience() {
             </label>
           </div>
           <label>
-            What kind of support are you considering?
+            Dukungan seperti apa yang sedang kamu pertimbangkan?
             <select
               required
               value={data.projectType}
               onChange={(event) => update("projectType", event.target.value)}
             >
               <option value="" disabled>
-                Choose the closest direction
+                Pilih arah yang paling mendekati
               </option>
-              <option>Template setup</option>
+              <option>Setup template</option>
               <option>Custom website</option>
-              <option>Website strategy</option>
-              <option>Source code handover</option>
+              <option>Strategi website</option>
+              <option>Handover source code</option>
               <option>Maintenance</option>
-              <option>Not sure yet</option>
+              <option>Belum yakin</option>
             </select>
           </label>
           <div className="form-heading">
             <span>02 / 03</span>
             <div>
-              <h2>Your website direction</h2>
-              <p>Focus on the outcome, not the technical solution.</p>
+              <h2>Arah website-mu</h2>
+              <p>Fokus pada hasil yang kamu inginkan, bukan solusi teknisnya.</p>
             </div>
           </div>
           <label className="field-primary">
-            What should the website help you do?
+            Website ini paling ingin kamu gunakan untuk apa?
             <textarea
               required
               value={data.goal}
               onChange={(event) => update("goal", event.target.value)}
-              placeholder="For example: get freelance inquiries, support job applications, or present my work clearly."
+              placeholder="Contoh: mendapat inquiry freelance, mendukung lamaran kerja, atau menampilkan karyamu dengan jelas."
             />
           </label>
           <label>
-            Who should it speak to?
+            Siapa yang ingin kamu ajak bicara?
             <textarea
               required
               value={data.audience}
               onChange={(event) => update("audience", event.target.value)}
-              placeholder="Potential clients, recruiters, collaborators, or another specific audience."
+              placeholder="Calon client, recruiter, collaborator, atau audiens spesifik lainnya."
             />
           </label>
           <label>
-            What material do you already have?
+            Material apa yang sudah kamu punya?
             <textarea
               value={data.material}
               onChange={(event) => update("material", event.target.value)}
-              placeholder="Projects, photos, writing, an existing profile, or nothing yet."
+              placeholder="Project, foto, tulisan, profile yang sudah ada, atau belum punya apa-apa."
             />
           </label>
           <div className="form-heading">
             <span>03 / 03</span>
             <div>
-              <h2>Timing and readiness</h2>
-              <p>Estimates are useful. They do not lock you in.</p>
+              <h2>Timing dan kesiapan</h2>
+              <p>Perkiraan akan membantu, tetapi tidak mengikatmu.</p>
             </div>
           </div>
           <div className="field-row">
             <label>
-              Preferred timeline
+              Timeline yang kamu inginkan
               <input
                 value={data.timeline}
                 onChange={(event) => update("timeline", event.target.value)}
-                placeholder="A date or flexible"
+                placeholder="Tanggal tertentu atau fleksibel"
               />
             </label>
             <label>
-              Budget context
+              Konteks budget
               <input
                 value={data.budget}
                 onChange={(event) => update("budget", event.target.value)}
-                placeholder="Optional, but useful"
+                placeholder="Opsional, tetapi akan membantu"
               />
             </label>
           </div>
           <button className="button button-lime form-submit" data-cta-reveal type="submit">
-            Prepare my brief <Send size={17} />
+            Siapkan brief-ku <Send size={17} />
           </button>
           <p className="form-note" id="brief-privacy-note">
-            Your answers stay in this browser until you choose how to send them.
+            Jawabanmu tetap tersimpan di browser ini sampai kamu memilih cara mengirimkannya.
           </p>
         </form>
       ) : (
@@ -220,21 +220,21 @@ export function BriefExperience() {
           <div className="result-icon">
             <Check />
           </div>
-          <span className="eyebrow">Brief prepared</span>
-          <h2>Your project has a clearer starting point</h2>
+          <span className="eyebrow">Brief sudah siap</span>
+          <h2>Project-mu kini punya titik mulai yang lebih jelas</h2>
           <p>
-            Review the summary, copy it, or open your email app. Nothing has
-            been sent automatically.
+            Review rangkumannya, copy, atau buka aplikasi email-mu. Belum ada
+            apa pun yang terkirim secara otomatis.
           </p>
           <pre>{summary}</pre>
           <div className="result-actions">
             <button className="button button-lime" type="button" onClick={copy}>
               <Clipboard size={17} />
-              {copyState === "success" ? "Copied" : "Copy brief"}
+              {copyState === "success" ? "Sudah disalin" : "Salin brief"}
             </button>
             {mailto && (
               <a className="button button-outline" href={mailto}>
-                Open email <Send size={17} />
+                Buka email <Send size={17} />
               </a>
             )}
             <button
@@ -242,20 +242,20 @@ export function BriefExperience() {
               type="button"
               onClick={() => setSubmitted(false)}
             >
-              Edit answers
+              Edit jawaban
             </button>
           </div>
           <p className="copy-status" aria-live="polite">
             {copyState === "success"
-              ? "Brief copied. You can paste it into your preferred contact channel."
+              ? "Brief sudah disalin. Kamu bisa paste ke channel contact pilihanmu."
               : copyState === "error"
-                ? "Copy was unavailable. Select the brief above and copy it manually."
+                ? "Brief tidak bisa disalin otomatis. Pilih teks di atas lalu salin secara manual."
                 : ""}
           </p>
           {!studioEmail && (
             <small>
-              Contact email is not configured yet. Copy this brief and send it
-              through your preferred contact channel.
+              Email contact belum dikonfigurasi. Copy brief ini lalu kirim melalui
+              channel contact pilihanmu.
             </small>
           )}
         </div>
