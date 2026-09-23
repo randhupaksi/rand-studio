@@ -2,18 +2,18 @@ import type { ProofPoint } from "@/types/content";
 
 export const proofPoints: ProofPoint[] = [
   {
-    label: "Live product system",
+    label: "Product system yang nyata",
     value: "RandFolio",
-    copy: "A complete portfolio foundation with multiple personas, responsive behavior, and a guided brief flow.",
+    copy: "Fondasi portfolio lengkap dengan beberapa persona, responsive behavior, dan brief flow yang terarah.",
   },
   {
-    label: "Visible process",
-    value: "From brief to release",
-    copy: "Every engagement has an explicit scope, decision trail, review point, and delivery path.",
+    label: "Proses yang terlihat",
+    value: "Dari brief sampai rilis",
+    copy: "Setiap engagement punya scope, jejak keputusan, titik review, dan alur delivery yang jelas.",
   },
   {
-    label: "Independent ownership",
-    value: "Built by Randhu",
-    copy: "Strategy, interface craft, and frontend implementation stay connected instead of being passed between layers.",
+    label: "Ownership independen",
+    value: "Dibuat oleh Randhu",
+    copy: "Strategy, interface craft, dan frontend implementation tetap terhubung tanpa berpindah-pindah tangan.",
   },
 ];

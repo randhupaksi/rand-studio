@@ -3,22 +3,22 @@ import type { ProcessStep } from "@/types/content";
 export const process: ProcessStep[] = [
   {
     number: "01",
-    title: "Find the signal",
-    copy: "We clarify the audience, outcome, and material already worth keeping.",
+    title: "Temukan intinya",
+    copy: "Kita memperjelas audiens, tujuan, dan material yang memang layak dipertahankan.",
   },
   {
     number: "02",
-    title: "Shape the story",
-    copy: "The content becomes a deliberate page structure instead of a list of everything.",
+    title: "Bentuk ceritanya",
+    copy: "Content-mu disusun menjadi struktur halaman yang terarah, bukan daftar semua hal.",
   },
   {
     number: "03",
-    title: "Build with character",
-    copy: "Design, responsive behavior, and motion are developed as one coherent system.",
+    title: "Bangun dengan karakter",
+    copy: "Design, responsive behavior, dan motion dikembangkan sebagai satu sistem yang utuh.",
   },
   {
     number: "04",
-    title: "Refine and release",
-    copy: "We review the real experience, resolve the edges, and prepare a clear handoff.",
+    title: "Rapikan dan luncurkan",
+    copy: "Kita meninjau pengalaman nyata, merapikan detailnya, lalu menyiapkan handoff yang jelas.",
   },
 ];
