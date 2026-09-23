@@ -12,29 +12,29 @@ export function ServicesPage() {
         eyebrow="Services"
         title={
           <>
-            Built with
+            Built With
             <br />
             {" "}
-            <em>clear direction</em>
+            <em>Clear Direction</em>
           </>
         }
-        intro="Start with a focused portfolio foundation, shape a more personal direction, or bring an existing website closer to launch."
+        intro="Mulai dari fondasi portfolio yang fokus, bentuk arah yang lebih personal, atau bawa website yang sudah ada lebih dekat ke launch."
         actions={
           <div className="page-hero-actions__row">
-            <ButtonLink to="/brief">Start a project</ButtonLink>
-            <ButtonLink to="/products" tone="outline">Explore RandFolio</ButtonLink>
+            <ButtonLink to="/brief">Mulai project</ButtonLink>
+            <ButtonLink to="/products" tone="outline">Jelajahi RandFolio</ButtonLink>
           </div>
         }
         aside={
           <div className="service-hero-map">
             <div className="service-hero-map__intro">
-              <span>Ways to work together</span>
-              <p>Start with the level of direction your website actually needs.</p>
+              <span>Cara kita bisa bekerja sama</span>
+              <p>Mulai dari level arahan yang benar-benar dibutuhkan website-mu.</p>
             </div>
             {[
-              ["01", "Template setup", "Make RandFolio feel like yours"],
-              ["02", "Custom website", "Shape a clearer digital presence"],
-              ["03", "Website strategy", "Turn scattered ideas into a useful plan"],
+              ["01", "Setup template", "Buat RandFolio terasa milikmu"],
+              ["02", "Custom website", "Bentuk digital presence yang lebih jelas"],
+              ["03", "Strategi website", "Ubah ide yang tersebar menjadi plan yang berguna"],
             ].map(([number, title, description]) => (
               <div className="service-hero-map__item" data-hero-reveal key={number}>
                 <span>{number}</span>
@@ -61,7 +61,7 @@ export function ServicesPage() {
               <p>{service.summary}</p>
             </div>
             <div className="service-fit">
-              <span>Best for</span>
+              <span>Cocok untuk</span>
               <p>{service.bestFor}</p>
             </div>
             <ul>
@@ -77,19 +77,20 @@ export function ServicesPage() {
       </section>
       <section className="scope-note section-pad violet-section">
         <SectionIntro
-          eyebrow="Clear before committed"
+          eyebrow="Jelas sebelum berkomitmen"
           invert
           title={
             <>
-              A recommendation first
+              Mulai dari rekomendasi
               <br />
-              <em>A proposal second</em>
+              {" "}
+              <em>lanjut ke proposal</em>
             </>
           }
-          copy="Pricing follows the real scope rather than a vague promise. Your brief helps identify the smallest useful engagement."
+          copy="Harga mengikuti scope yang sebenarnya, bukan janji yang samar. Brief-mu membantu menemukan bentuk kerja sama paling tepat dan efisien."
         />
         <ButtonLink to="/brief" tone="paper" reveal>
-          Share your project
+          Ceritakan project-mu
         </ButtonLink>
       </section>
     </>

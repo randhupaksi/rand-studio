@@ -15,16 +15,17 @@ export function ProductsPage() {
   return (
     <>
       <PageHero
-        eyebrow="Products / RandFolio"
+        eyebrow="Product / RandFolio"
         title={
           <>
-            A portfolio foundation
+            Fondasi portfolio
             <br />
-            <em>with room to become yours</em>
+            {" "}
+            <em>siap kamu jadikan milikmu</em>
           </>
         }
-        intro="RandFolio is RandStudio's flagship product: a complete personal website system for presenting work, context, and a clear next step."
-        aside="It is a real product example - not an invented client case study."
+        intro="RandFolio adalah produk utama RandStudio: sistem website personal lengkap untuk menampilkan karya, konteks, dan langkah berikutnya yang jelas."
+        aside="Ini adalah contoh product yang nyata, bukan case study client yang dibuat-buat."
       />
       <section
         className="product-page-feature section-pad paper-section"
@@ -34,29 +35,29 @@ export function ProductsPage() {
           <ProductPreview />
         </div>
         <div className="product-page-copy">
-          <p className="eyebrow">One system, many stories</p>
-          <h2>Designed to be personalized not simply recolored</h2>
+          <p className="eyebrow">Satu sistem, banyak cerita</p>
+          <h2>Dibuat untuk jadi milikmu</h2>
           <p>
-            The structure supports freelancers, fresh graduates, and creative
-            professionals while keeping the story, selected work, and contact
-            direction specific to each person.
+            Strukturnya mendukung freelancer, fresh graduate, dan creative
+            professional, sambil menjaga cerita, karya pilihan, dan arah contact
+            tetap spesifik untuk setiap orang.
           </p>
           <ul>
             <li>
               <Check size={18} />
-              Editorial personal homepage
+              Homepage personal bergaya editorial
             </li>
             <li>
               <Check size={18} />
-              Work and case-study routes
+              Route work dan case study
             </li>
             <li>
               <Check size={18} />
-              Responsive navigation and motion
+              Navigation dan motion yang responsive
             </li>
             <li>
               <Check size={18} />
-              Guided project brief flow
+              Alur project brief yang terarah
             </li>
           </ul>
           {external ? (
@@ -67,11 +68,11 @@ export function ProductsPage() {
               target="_blank"
               rel="noreferrer"
             >
-              View live product <ExternalLink size={17} />
+              Lihat product live <ExternalLink size={17} />
             </a>
           ) : (
             <ButtonLink to="/brief" tone="outline" reveal>
-              Ask about RandFolio
+              Tanya tentang RandFolio
             </ButtonLink>
           )}
         </div>
@@ -79,13 +80,14 @@ export function ProductsPage() {
       <section className="persona-strip section-pad">
         <SectionIntro
           index="01"
-          eyebrow="Flexible by design"
+          eyebrow="Fleksibel sejak awal"
           invert
           title={
             <>
-              Same foundation
+              Satu fondasi
               <br />
-              <em>Different emphasis</em>
+              {" "}
+              <em>banyak kemungkinan</em>
             </>
           }
         />
@@ -103,15 +105,16 @@ export function ProductsPage() {
       <section className="license-section section-pad paper-section">
         <SectionIntro
           index="02"
-          eyebrow="Ways to use it"
+          eyebrow="Cara menggunakannya"
           title={
             <>
-              Choose the ownership
+              Pilih cara
               <br />
-              <em>that matches the need</em>
+              {" "}
+              <em>yang paling cocok</em>
             </>
           }
-          copy="RandFolio can be delivered as a guided setup, deeper customization, or a source handover. The boundaries stay explicit."
+          copy="RandFolio bisa hadir sebagai guided setup, customization yang lebih dalam, atau source handover. Batasnya tetap dijelaskan sejak awal."
         />
         <div className="license-grid">
           {licenseOptions.map(({ title, copy }) => (
