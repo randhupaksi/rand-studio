@@ -1,54 +1,75 @@
 # RandStudio
 
-RandStudio is an independent digital product studio website for presenting services, the RandFolio product, visible work, studio principles, FAQs, and a static project-brief flow.
+RandStudio is the public website for Randhu's independent digital product studio. It presents website services, the RandFolio product foundation, studio principles, selected proof, FAQs, and a project brief experience.
+
+The business is positioned around clear website direction and delivery, not just implementation. Current service offers are template setup, custom websites, website strategy, source handover, and maintenance. The site intentionally avoids invented client results, guarantees, and pricing.
+
+## Routes
+
+| Route | Purpose |
+| --- | --- |
+| `/` | Studio positioning, services, process, RandFolio, proof, founder, and project CTA |
+| `/services` | Service offers, fit, and included work |
+| `/products` | RandFolio, supported personas, and setup/handover options |
+| `/work` | RandFolio product proof and the studio's visible process |
+| `/about` | Studio principles and founder context |
+| `/faq` | Common scope, ownership, pricing, and hosting questions |
+| `/brief` | Prepare a project brief locally, then copy it or open an email draft |
+| `*` | Not-found page |
+
+## Brief flow and contact
+
+The project brief is client-side only. Answers stay in page state while the page is open. Submitting prepares a readable summary; it does not send data to a server. The visitor can copy the summary or, when `VITE_CONTACT_EMAIL` is set, open a prefilled email in their own mail application. Nothing is sent automatically.
+
+Set `VITE_CONTACT_EMAIL` to enable the email action. Set `VITE_RANDFOLIO_URL` to override the product link; without it, the site links to `/products#randfolio`.
+
+```env
+VITE_CONTACT_EMAIL=hello@example.com
+VITE_RANDFOLIO_URL=https://example.com/randfolio
+```
+
+Do not put secrets or private credentials in Vite environment variables: values prefixed with `VITE_` are bundled for the browser.
 
 ## Stack
 
-- React 19 and TypeScript
-- Vite 8
-- React Router
-- Tailwind CSS 4 with semantic design tokens
-- GSAP and Lenis for motion and smooth scrolling
+- React 19, TypeScript, and Vite 8
+- React Router for route composition
+- Tailwind CSS 4 through `@tailwindcss/vite`
+- GSAP for reveal behavior and Lenis for smooth scrolling
 - Lucide React for icons
+- npm with the checked-in `package-lock.json`
 
-## Architecture
+## Source structure
 
 ```text
 src/
 ├── components/
-│   ├── common/       Route-wide behavior wrappers
+│   ├── common/       Route-wide wrappers and behavior
 │   ├── layout/       Header, footer, and root layout
-│   ├── sections/     Page and feature sections
-│   └── ui/           Reusable presentational primitives
-├── data/             Centralized studio content
-├── hooks/            Page behavior and motion hooks
-├── lib/              Framework-agnostic utilities
-├── pages/            Route composition only
-├── styles/           Design-system tokens
+│   ├── sections/     Home and brief feature sections
+│   └── ui/           Shared presentational components
+├── data/             Studio, service, product, FAQ, and proof content
+├── hooks/            Page metadata, reveal, and scrolling behavior
+├── lib/              Small shared utilities
+├── pages/            Route-level composition
+├── styles/           Tailwind theme bridge and design tokens
 └── types/            Shared content contracts
 ```
 
-Dependency flow stays one-way: pages compose sections, sections use shared UI and data, and shared modules do not import route code.
+`src/globals.css` loads Tailwind, `src/styles/design-system.css`, and `src/index.css`. The index stylesheet currently contains most of the established layout and component styling; the design-system stylesheet bridges semantic theme values into Tailwind. New changes should follow these existing styles and tokens rather than treating the token file as the only styling source.
 
-The existing `src/index.css` remains the visual compatibility layer. `src/globals.css` activates Tailwind and design-system tokens first, then loads that stylesheet last to preserve the established interface exactly while future work migrates incrementally.
+Pages compose sections. Sections use local data and shared UI; shared modules should not import route-level code.
 
-## Development
+## Development and checks
+
+Run from this directory:
 
 ```bash
 npm install
 npm run dev
-```
-
-## Validation
-
-```bash
 npm run lint
 npm run build
+npm run preview
 ```
 
-Optional environment variables:
-
-```env
-VITE_CONTACT_EMAIL=hello@example.com
-VITE_RANDFOLIO_URL=https://example.com
-```
+`npm run build` runs TypeScript project checks followed by the Vite production build. `npm run lint` runs Oxlint.
