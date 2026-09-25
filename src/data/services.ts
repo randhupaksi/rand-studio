@@ -3,16 +3,16 @@ import type { ServiceOffering } from "@/types/content";
 export const services: ServiceOffering[] = [
   {
     number: "01",
-    title: "Template setup",
+    title: "Setup template",
     summary:
-      "A focused personal website built from a proven foundation, then shaped around your own story and work.",
+      "Website personal yang fokus, dibangun dari fondasi yang sudah teruji lalu dibentuk mengikuti cerita dan karyamu.",
     bestFor:
-      "People who want to launch clearly without starting from a blank page.",
+      "Untuk kamu yang ingin launch dengan jelas tanpa mulai dari halaman kosong.",
     includes: [
-      "Content direction",
-      "Template personalization",
-      "Responsive quality check",
-      "Launch handoff",
+      "Arah content",
+      "Personalisasi template",
+      "Quality check responsive",
+      "Handoff untuk launch",
     ],
     accent: "lime",
   },
@@ -20,44 +20,44 @@ export const services: ServiceOffering[] = [
     number: "02",
     title: "Custom website",
     summary:
-      "A distinct website direction for work that needs its own structure, visual language, and interaction.",
+      "Arah website yang khas untuk karya yang membutuhkan struktur, bahasa visual, dan interaction-nya sendiri.",
     bestFor:
-      "Independent professionals with a specific offer, audience, or body of work.",
+      "Untuk profesional independen dengan offer, audiens, atau kumpulan karya yang spesifik.",
     includes: [
-      "Discovery and direction",
+      "Discovery dan direction",
       "Custom interface design",
       "Frontend development",
-      "Launch support",
+      "Support saat launch",
     ],
     accent: "violet",
   },
   {
     number: "03",
-    title: "Website strategy",
+    title: "Strategi website",
     summary:
-      "A clarity session that turns scattered ideas into a useful website narrative and practical page plan.",
+      "Sesi untuk mengubah ide yang masih tersebar menjadi narasi website dan page plan yang bisa dipakai.",
     bestFor:
-      "People who know they need a site but are not ready to design or build yet.",
+      "Untuk kamu yang tahu butuh website, tetapi belum siap design atau build sekarang.",
     includes: [
-      "Positioning review",
-      "Audience and goal mapping",
-      "Content hierarchy",
-      "Recommended next step",
+      "Review positioning",
+      "Mapping audiens dan tujuan",
+      "Hierarki content",
+      "Rekomendasi langkah berikutnya",
     ],
     accent: "blue",
   },
   {
     number: "04",
-    title: "Source handover",
+    title: "Handover source code",
     summary:
-      "A documented source-code package for clients who need long-term ownership and technical flexibility.",
+      "Package source code yang terdokumentasi untuk kamu yang membutuhkan ownership jangka panjang dan fleksibilitas teknis.",
     bestFor:
-      "Teams or individuals with their own developer or future product roadmap.",
+      "Untuk tim atau individu yang sudah punya developer atau roadmap product berikutnya.",
     includes: [
-      "Clean project source",
-      "Setup notes",
-      "Deployment guidance",
-      "Ownership terms",
+      "Source project yang rapi",
+      "Catatan setup",
+      "Panduan deployment",
+      "Ketentuan ownership",
     ],
     accent: "coral",
   },
@@ -65,14 +65,14 @@ export const services: ServiceOffering[] = [
     number: "05",
     title: "Maintenance",
     summary:
-      "Ongoing care for updates, small improvements, and the details that keep a website useful after launch.",
+      "Perawatan berkelanjutan untuk update, improvement kecil, dan detail yang menjaga website tetap berguna setelah launch.",
     bestFor:
-      "Clients who prefer a reliable partner instead of managing every change alone.",
+      "Untuk kamu yang lebih nyaman punya partner tepercaya daripada mengurus setiap perubahan sendirian.",
     includes: [
-      "Content updates",
-      "Interface refinements",
+      "Update content",
+      "Penyempurnaan interface",
       "Technical checks",
-      "Agreed support window",
+      "Support window yang disepakati",
     ],
     accent: "pink",
   },

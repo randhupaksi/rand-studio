@@ -4,7 +4,7 @@ export const studioEmail = import.meta.env.VITE_CONTACT_EMAIL as
 
 export const siteMeta = {
   name: "RandStudio",
-  homeTitle: "Personal websites with direction",
+  homeTitle: "Website personal dengan arah yang jelas",
   description:
-    "Independent digital product studio for personal websites, portfolios, and focused landing pages.",
+    "Studio digital independen untuk website personal, portfolio, dan landing page yang punya arah.",
 };

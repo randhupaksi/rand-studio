@@ -1,4 +1,4 @@
-import { Check } from "lucide-react";
+import { ArrowRight, Check } from "lucide-react";
 import { ButtonLink } from "@/components/ui/button-link";
 import { PageHero } from "@/components/ui/page-hero";
 import { SectionIntro } from "@/components/ui/section-intro";
@@ -8,16 +8,45 @@ export function ServicesPage() {
   return (
     <>
       <PageHero
+        className="services-page-hero"
         eyebrow="Services"
         title={
           <>
-            Support shaped around
+            Built With
             <br />
-            <em>the next useful step</em>
+            {" "}
+            <em>Clear Direction</em>
           </>
         }
-        intro="From a focused template setup to a custom website, each engagement begins with clarity about what the site needs to do."
-        aside="Scope, ownership, revisions, timing, and launch support are agreed before production begins."
+        intro="Mulai dari fondasi portfolio yang fokus, bentuk arah yang lebih personal, atau bawa website yang sudah ada lebih dekat ke launch."
+        actions={
+          <div className="page-hero-actions__row">
+            <ButtonLink to="/brief">Mulai project</ButtonLink>
+            <ButtonLink to="/products" tone="outline">Jelajahi RandFolio</ButtonLink>
+          </div>
+        }
+        aside={
+          <div className="service-hero-map">
+            <div className="service-hero-map__intro">
+              <span>Cara kita bisa bekerja sama</span>
+              <p>Mulai dari level arahan yang benar-benar dibutuhkan website-mu.</p>
+            </div>
+            {[
+              ["01", "Setup template", "Buat RandFolio terasa milikmu"],
+              ["02", "Custom website", "Bentuk digital presence yang lebih jelas"],
+              ["03", "Strategi website", "Ubah ide yang tersebar menjadi plan yang berguna"],
+            ].map(([number, title, description]) => (
+              <div className="service-hero-map__item" data-hero-reveal key={number}>
+                <span>{number}</span>
+                <div>
+                  <strong>{title}</strong>
+                  <p>{description}</p>
+                </div>
+                <ArrowRight aria-hidden="true" size={16} />
+              </div>
+            ))}
+          </div>
+        }
       />
       <section className="service-catalog section-pad paper-section">
         {services.map((service) => (
@@ -32,7 +61,7 @@ export function ServicesPage() {
               <p>{service.summary}</p>
             </div>
             <div className="service-fit">
-              <span>Best for</span>
+              <span>Cocok untuk</span>
               <p>{service.bestFor}</p>
             </div>
             <ul>
@@ -48,19 +77,20 @@ export function ServicesPage() {
       </section>
       <section className="scope-note section-pad violet-section">
         <SectionIntro
-          eyebrow="Clear before committed"
+          eyebrow="Jelas sebelum berkomitmen"
           invert
           title={
             <>
-              A recommendation first
+              Mulai dari rekomendasi
               <br />
-              <em>A proposal second</em>
+              {" "}
+              <em>lanjut ke proposal</em>
             </>
           }
-          copy="Pricing follows the real scope rather than a vague promise. Your brief helps identify the smallest useful engagement."
+          copy="Harga mengikuti scope yang sebenarnya, bukan janji yang samar. Brief-mu membantu menemukan bentuk kerja sama paling tepat dan efisien."
         />
-        <ButtonLink to="/brief" tone="paper">
-          Share your project
+        <ButtonLink to="/brief" tone="paper" reveal>
+          Ceritakan project-mu
         </ButtonLink>
       </section>
     </>

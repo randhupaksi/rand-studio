@@ -2,19 +2,19 @@ import type { StudioPrinciple } from "@/types/content";
 
 export const studioPrinciples: StudioPrinciple[] = [
   {
-    title: "Clarity before decoration",
-    copy: "The page should explain itself before motion or styling asks for attention.",
+    title: "Kejelasan sebelum dekorasi",
+    copy: "Halamanmu harus mudah dipahami sebelum motion atau styling meminta perhatian.",
   },
   {
-    title: "Character without noise",
-    copy: "A distinct visual direction can still be disciplined, accessible, and useful.",
+    title: "Karakter tanpa keramaian",
+    copy: "Arah visual yang khas tetap bisa terasa rapi, mudah diakses, dan berguna.",
   },
   {
-    title: "Scope without ambiguity",
-    copy: "Revisions, ownership, hosting, content, and support should never be hidden in implication.",
+    title: "Scope tanpa area abu-abu",
+    copy: "Revisi, ownership, hosting, content, dan support harus dibicarakan dengan jelas sejak awal.",
   },
   {
-    title: "Proof without invention",
-    copy: "Products and outcomes are presented with their real context - including what is still in progress.",
+    title: "Bukti tanpa mengada-ada",
+    copy: "Produk dan hasil ditampilkan dengan konteks yang sebenarnya, termasuk bagian yang masih berjalan.",
   },
 ];

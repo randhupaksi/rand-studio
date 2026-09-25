@@ -4,32 +4,32 @@ export const personaDirections: PersonaDirection[] = [
   {
     initials: "MS",
     title: "Freelancer",
-    copy: "Services and selected outcomes",
+    copy: "Layanan dan hasil pilihan",
   },
   {
     initials: "RP",
     title: "Fresh graduate",
-    copy: "Capability and project thinking",
+    copy: "Kemampuan dan cara berpikir project",
   },
   {
     initials: "NW",
     title: "Creative professional",
-    copy: "Narrative and visual authorship",
+    copy: "Cerita dan karya visual yang personal",
   },
 ];
 
 export const licenseOptions: LicenseOption[] = [
   {
     title: "Guided setup",
-    copy: "A finished website shaped and launched with you.",
+    copy: "Website jadi yang dibentuk dan diluncurkan bersama kamu.",
   },
   {
     title: "Custom direction",
-    copy: "A more distinct result using the system as a starting point.",
+    copy: "Hasil yang lebih khas dengan sistem ini sebagai titik awal.",
   },
   {
     title: "Source handover",
-    copy: "Clean project source and setup guidance for long-term control.",
+    copy: "Source project yang rapi dan panduan setup untuk kontrol jangka panjang.",
   },
 ];
 

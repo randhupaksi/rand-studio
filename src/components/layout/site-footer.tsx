@@ -7,19 +7,19 @@ export function SiteFooter() {
   return (
     <footer className="site-footer">
       <div className="footer-lead">
-        <p className="eyebrow">A clearer place for your work</p>
-        <h2>Ready when your ideas are?</h2>
-        <Link className="text-link on-dark" to="/brief">
-          Start with a short brief <ArrowRight size={18} />
+        <p className="eyebrow" data-cta-reveal>Tempat yang lebih jelas untuk karyamu</p>
+        <h2 data-cta-reveal>Siap saat idemu sudah matang?</h2>
+        <Link className="text-link on-dark" data-cta-reveal to="/brief">
+          Mulai dari brief singkat <ArrowRight size={18} />
         </Link>
       </div>
       <div className="footer-grid">
         <BrandMark />
         <p>
-          Independent digital product studio for personal websites, portfolios,
-          and focused landing pages.
+          Studio digital independen untuk website personal, portfolio, dan
+          landing page yang punya arah.
         </p>
-        <nav aria-label="Footer navigation">
+        <nav aria-label="Navigasi footer">
           {navigation.map((item) => (
             <Link key={item.to} to={item.to}>
               {item.label}
@@ -27,9 +27,9 @@ export function SiteFooter() {
           ))}
         </nav>
         <p className="footer-meta">
-          Built with care by Randhu
+          Dibuat dengan perhatian oleh Randhu
           <br />
-          Indonesia - available remotely
+          Indonesia - tersedia secara remote
         </p>
       </div>
     </footer>

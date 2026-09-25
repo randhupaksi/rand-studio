@@ -7,46 +7,47 @@ export function AboutPage() {
   return (
     <>
       <PageHero
-        eyebrow="About RandStudio"
+        eyebrow="Tentang RandStudio"
         title={
           <>
-            Small by structure
+            Kecil dalam tim
             <br />
-            <em>Serious about the work</em>
+            {" "}
+            <em>Serius pada hasil</em>
           </>
         }
-        intro="RandStudio is an independent web studio created by Randhu to connect product thinking, editorial interface design, and frontend craft."
-        aside="Focused on personal websites, portfolios, and clear digital presences for people with work worth understanding."
+        intro="RandStudio adalah studio web independen yang dibuat Randhu untuk menghubungkan product thinking, editorial interface design, dan frontend craft."
+        aside="Fokus pada website personal, portfolio, dan digital presence yang jelas untuk kamu yang punya karya layak dipahami."
       />
       <section className="manifesto section-pad paper-section">
-        <p className="eyebrow">The premise</p>
+        <p className="eyebrow">Premisnya</p>
         <h2 data-reveal>
-          A website should do more than prove you exist. It should help the
-          right person understand why your work matters
+          Website yang baik membuat karyamu lebih mudah dipahami dan dipilih
         </h2>
         <div className="manifesto-copy" data-reveal>
           <p>
-            That requires more than adding sections to a template. The material
-            needs hierarchy. The interface needs character. The final result
-            needs to work on a real phone, survive real content, and give
-            someone a clear next step.
+            Itu membutuhkan lebih dari sekadar menambah section ke template.
+            Materialnya butuh hierarchy. Interface-nya butuh karakter. Hasil
+            akhirnya harus nyaman dipakai di phone nyata, kuat menghadapi content
+            sungguhan, dan memberi orang langkah berikutnya yang jelas.
           </p>
           <p>
-            RandStudio stays intentionally focused so those concerns can be
-            handled as one connected problem.
+            RandStudio sengaja tetap fokus supaya semua hal itu bisa ditangani
+            sebagai satu masalah yang terhubung.
           </p>
         </div>
       </section>
       <section className="principles section-pad">
         <SectionIntro
           index="01"
-          eyebrow="Working principles"
+          eyebrow="Prinsip kerja"
           invert
           title={
             <>
-              The values are visible
+              Nilai kami terlihat
               <br />
-              <em>in the decisions</em>
+              {" "}
+              <em>di setiap keputusan</em>
             </>
           }
         />
@@ -62,21 +63,21 @@ export function AboutPage() {
       </section>
       <section className="founder-note section-pad violet-section">
         <div>
-          <p className="eyebrow">A note from Randhu</p>
+          <p className="eyebrow">Catatan dari Randhu</p>
           <h2>
-            Built from the belief that careful work deserves careful
-            presentation
+            Karya yang dikerjakan serius layak ditampilkan dengan serius
           </h2>
         </div>
         <div>
           <p>
-            RandStudio grew from making and refining digital products hands-on.
-            It is a place to turn that craft into a focused service: helping
-            people move from scattered material to a website they can
-            confidently send.
+            RandStudio tumbuh dari proses membuat dan menyempurnakan digital
+            product secara langsung. Studio ini menjadi tempat untuk mengubah
+            craft tersebut menjadi layanan yang fokus: membantu kamu bergerak
+            dari material yang tersebar menuju website yang bisa kamu kirimkan
+            dengan percaya diri.
           </p>
-          <ButtonLink to="/brief" tone="paper">
-            Tell me what you are building
+          <ButtonLink to="/brief" tone="paper" reveal>
+            Ceritakan project yang sedang kamu bangun
           </ButtonLink>
         </div>
       </section>

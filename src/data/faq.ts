@@ -2,38 +2,38 @@ import type { FaqItem } from "@/types/content";
 
 export const faqs: FaqItem[] = [
   {
-    question: "Do I need finished website copy before we start?",
+    question: "Apakah copy website harus sudah selesai sebelum mulai?",
     answer:
-      "No. Rough notes, existing profiles, project links, and a clear conversation are enough to begin. Content direction is part of the process, while final writing depth depends on the agreed scope.",
+      "Tidak. Catatan kasar, profile yang sudah ada, link project, dan percakapan yang jelas sudah cukup untuk mulai. Arah content adalah bagian dari proses, sementara kedalaman penulisan mengikuti scope yang disepakati.",
   },
   {
-    question: "Is RandFolio just a downloadable template?",
+    question: "Apakah RandFolio hanya template yang bisa di-download?",
     answer:
-      "RandFolio is a proven product foundation. It can support a guided setup, customization, or a more complete handover. The offer is the finished result and the thinking around it, not only a folder of source files.",
+      "RandFolio adalah fondasi website yang sudah teruji. Kamu bisa memilih guided setup, customization, atau handover yang lebih lengkap. Yang kamu dapat bukan sekadar folder source code, tetapi hasil jadi beserta arahan di baliknya.",
   },
   {
-    question: "How is a custom website different from template setup?",
+    question: "Apa bedanya custom website dan setup template?",
     answer:
-      "Template setup starts from an established content and interface system. Custom work begins with your specific goals and can change the information architecture, visual direction, and interaction model more substantially.",
+      "Setup template dimulai dari sistem content dan interface yang sudah tersedia. Custom website dimulai dari tujuan spesifikmu dan bisa mengubah information architecture, arah visual, serta interaction model dengan lebih mendalam.",
   },
   {
-    question: "How much does a project cost?",
+    question: "Berapa biaya sebuah project?",
     answer:
-      "Pricing follows scope: the number of pages, content readiness, customization depth, timeline, and handover needs. Share a brief first and you will receive a clear recommendation before committing.",
+      "Harga mengikuti scope: jumlah halaman, kesiapan content, kedalaman customization, timeline, dan kebutuhan handover. Kirim brief terlebih dulu, lalu kamu akan mendapat rekomendasi yang jelas sebelum berkomitmen.",
   },
   {
-    question: "Are domain and hosting included?",
+    question: "Apakah domain dan hosting sudah termasuk?",
     answer:
-      "They are discussed explicitly in the proposal. RandStudio can guide setup and deployment, but recurring third-party fees remain transparent and separate unless the scope says otherwise.",
+      "Keduanya akan dibahas secara jelas di proposal. RandStudio bisa membantu setup dan deployment, tetapi biaya berulang dari pihak ketiga tetap transparan dan terpisah kecuali scope menyebutkan sebaliknya.",
   },
   {
-    question: "Will I own the website?",
+    question: "Apakah website-nya akan menjadi milikku?",
     answer:
-      "Usage, source access, and ownership are written into each package. A source-code handover is available when full technical ownership is important to your workflow.",
+      "Hak penggunaan, akses source, dan ownership ditulis di setiap package. Handover source code tersedia jika full technical ownership penting untuk workflow-mu.",
   },
   {
-    question: "Can you guarantee clients, hiring, or business growth?",
+    question: "Apakah kamu bisa menjamin client, pekerjaan, atau pertumbuhan bisnis?",
     answer:
-      "No. A thoughtful website can improve clarity, credibility, and how easily people understand your work, but it cannot honestly guarantee a commercial outcome.",
+      "Tidak. Website yang dipikirkan dengan baik bisa meningkatkan kejelasan, kredibilitas, dan cara orang memahami karyamu, tetapi tidak bisa menjamin hasil komersial secara jujur.",
   },
 ];

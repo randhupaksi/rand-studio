@@ -7,23 +7,24 @@ export function FaqPage() {
   return (
     <>
       <PageHero
-        eyebrow="Questions, answered clearly"
+        eyebrow="Pertanyaan, dijawab dengan jelas"
         title={
           <>
-            Useful details
+            Detail yang penting
             <br />
-            <em>before you commit</em>
+            {" "}
+            <em>sebelum kamu mulai</em>
           </>
         }
-        intro="The practical boundaries behind scope, ownership, content, and launch."
+        intro="Batas praktis di balik scope, ownership, content, dan launch."
       />
       <section className="faq-section section-pad paper-section">
         <div className="faq-aside">
           <span>01 / FAQ</span>
-          <h2>Clear answers</h2>
+          <h2>Jawaban yang jelas</h2>
           <p>
-            If your situation is different, the brief is the right place to add
-            context.
+            Kalau situasimu berbeda, brief adalah tempat yang tepat untuk
+            menambahkan konteks.
           </p>
         </div>
         <div className="faq-list">
@@ -43,18 +44,19 @@ export function FaqPage() {
       </section>
       <section className="scope-note section-pad coral-section">
         <SectionIntro
-          eyebrow="Still deciding?"
+          eyebrow="Masih menentukan pilihan?"
           title={
             <>
-              You do not need to choose
+              Kamu tidak harus memilih
               <br />
-              <em>the package alone</em>
+              {" "}
+              <em>sendirian</em>
             </>
           }
-          copy="Describe the situation and RandStudio will recommend the most sensible starting point."
+          copy="Ceritakan situasinya, lalu RandStudio akan merekomendasikan titik mulai yang paling masuk akal."
         />
-        <ButtonLink to="/brief" tone="paper">
-          Start a brief
+        <ButtonLink to="/brief" tone="paper" reveal>
+          Mulai brief
         </ButtonLink>
       </section>
     </>

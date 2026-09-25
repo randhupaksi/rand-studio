@@ -8,29 +8,30 @@ export function ProductFeatureSection() {
       <div className="product-copy">
         <SectionIntro
           index="03"
-          eyebrow="Flagship product"
+          eyebrow="Produk utama"
           title={
             <>
-              RandFolio,
+              RandFolio
               <br />
-              <em>A proven place to begin</em>
+              {" "}
+              <em>Awal yang siap dipakai</em>
             </>
           }
-          copy="One flexible portfolio system, shaped around real people instead of generic placeholder content."
+        copy="Satu sistem portfolio yang fleksibel, dibentuk untuk orang nyata, bukan content placeholder yang generik."
         />
         <div className="feature-points" data-reveal>
           <p>
-            <span>01</span> Guided content structure
+            <span>01</span> Struktur content yang terarah
           </p>
           <p>
-            <span>02</span> Responsive editorial design
+            <span>02</span> Editorial design yang responsive
           </p>
           <p>
-            <span>03</span> Personalization and launch path
+            <span>03</span> Personalisasi dan jalur launch
           </p>
         </div>
-        <ButtonLink to="/products" tone="outline">
-          Explore the product
+        <ButtonLink to="/products" tone="outline" reveal>
+          Jelajahi produknya
         </ButtonLink>
       </div>
       <div data-reveal>

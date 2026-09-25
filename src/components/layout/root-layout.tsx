@@ -5,6 +5,7 @@ import { usePageMeta } from "@/hooks/use-page-meta";
 import { useSmoothScroll } from "@/hooks/use-smooth-scroll";
 import { SiteFooter } from "./site-footer";
 import { SiteHeader } from "./site-header";
+import { MobileBottomNavigation } from "./mobile-bottom-navigation";
 
 export function RootLayout() {
   usePageMeta();
@@ -20,6 +21,7 @@ export function RootLayout() {
         </main>
       </MotionScope>
       <SiteFooter />
+      <MobileBottomNavigation />
     </div>
   );
 }

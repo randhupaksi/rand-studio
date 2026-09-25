@@ -35,6 +35,24 @@ export function useGsapReveal() {
           },
         );
       });
+
+      gsap.utils.toArray<HTMLElement>("[data-cta-reveal]").forEach((element) => {
+        gsap.fromTo(
+          element,
+          { y: 28, opacity: 0 },
+          {
+            y: 0,
+            opacity: 1,
+            duration: 0.8,
+            ease: "power3.out",
+            scrollTrigger: {
+              trigger: element,
+              start: "top 88%",
+              toggleActions: "play none none reverse",
+            },
+          },
+        );
+      });
     });
 
     return () => context.revert();

@@ -9,6 +9,7 @@ interface ButtonLinkProps extends PropsWithChildren {
   to: string;
   tone?: ButtonTone;
   className?: string;
+  reveal?: boolean;
 }
 
 export function ButtonLink({
@@ -16,9 +17,14 @@ export function ButtonLink({
   children,
   tone = "lime",
   className,
+  reveal = false,
 }: ButtonLinkProps) {
   return (
-    <Link className={cn("button", `button-${tone}`, className)} to={to}>
+    <Link
+      className={cn("button", `button-${tone}`, className)}
+      data-cta-reveal={reveal ? "" : undefined}
+      to={to}
+    >
       {children}
       <ArrowRight size={18} />
     </Link>
