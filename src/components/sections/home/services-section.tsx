@@ -6,7 +6,7 @@ import { services } from "@/data/services";
 
 export function ServicesSection() {
   return (
-    <section className="services-home section-pad">
+    <section className="services-home section-pad bg-ink">
       <SectionIntro
         index="02"
         eyebrow="Cara kita bisa bekerja sama"
@@ -16,23 +16,23 @@ export function ServicesSection() {
             Mulai dari sini
             <br />
             {" "}
-            <em>Bangun yang dibutuhkan</em>
+            <em>Bangun yang tepat</em>
           </>
         }
         copy="Layanan yang fokus untuk mengubah bahan mentah menjadi online presence yang berguna dan mudah diingat."
       />
-      <div className="service-rows">
+      <div className="service-rows mt-20 mb-12 border-t border-[var(--line)]">
         {services.slice(0, 3).map((service) => (
           <Link
             to="/services"
-            className={`service-row accent-${service.accent}`}
+            className={`service-row accent-${service.accent} grid grid-cols-[70px_.7fr_1fr_auto] items-center gap-6 border-b border-[var(--line)] py-[2.2rem] text-studio-white no-underline transition-[padding,color] duration-300 hover:px-[1.2rem] max-[760px]:grid-cols-[45px_1fr_auto] ${service.accent === "lime" ? "hover:text-lime" : service.accent === "violet" ? "hover:text-violet-bright" : "hover:text-blue"}`}
             key={service.title}
             data-reveal
           >
-            <span>{service.number}</span>
-            <h3>{service.title}</h3>
-            <p>{service.summary}</p>
-            <ArrowRight size={22} />
+            <span className="font-mono text-[.72rem] leading-none">{service.number}</span>
+            <h3 className="m-0 text-[clamp(1.7rem,3vw,3rem)] tracking-[-.055em] max-[760px]:text-[1.8rem]">{service.title}</h3>
+            <p className="m-0 text-muted max-[760px]:col-[2/-1]">{service.summary}</p>
+            <ArrowRight aria-hidden="true" size={22} className="max-[760px]:col-start-3 max-[760px]:row-start-1" />
           </Link>
         ))}
       </div>

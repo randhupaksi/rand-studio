@@ -18,12 +18,12 @@ export function ProofSection() {
         }
         copy="Tidak ada client fiktif atau hasil yang dibesar-besarkan. Kita mulai dari hal yang benar-benar bisa dilihat, dijelajahi, dan dibicarakan."
       />
-      <div className="proof-grid">
+      <div className="proof-grid mt-20 mb-12 grid grid-cols-3 gap-4 max-[760px]:grid-cols-1">
         {proofPoints.map((point) => (
-          <article key={point.label} data-reveal>
-            <span>{point.label}</span>
-            <h3>{point.value}</h3>
-            <p>{point.copy}</p>
+          <article className="flex min-h-[260px] flex-col rounded-[1.2rem] border border-[var(--paper-line)] p-[1.8rem] max-[760px]:min-h-[230px]" key={point.label} data-reveal>
+            <span className="font-mono text-[.7rem] leading-[1.2] uppercase">{point.label}</span>
+            <h3 className="mt-12 mb-4 text-[clamp(1.8rem,3vw,3rem)] tracking-[-.055em]">{point.value}</h3>
+            <p className="m-0 text-paper-muted">{point.copy}</p>
           </article>
         ))}
       </div>
