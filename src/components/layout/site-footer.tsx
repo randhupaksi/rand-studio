@@ -8,7 +8,7 @@ export function SiteFooter() {
     <footer className="site-footer">
       <div className="footer-lead">
         <p className="eyebrow" data-cta-reveal>Tempat yang lebih jelas untuk karyamu</p>
-        <h2 data-cta-reveal>Siap saat idemu sudah matang?</h2>
+        <h2 data-cta-reveal>Siap mulai ceritamu?</h2>
         <Link className="text-link on-dark" data-cta-reveal to="/brief">
           Mulai dari brief singkat <ArrowRight size={18} />
         </Link>
