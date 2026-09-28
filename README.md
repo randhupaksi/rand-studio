@@ -24,13 +24,13 @@ src/
 ├── hooks/            Page behavior and motion hooks
 ├── lib/              Framework-agnostic utilities
 ├── pages/            Route composition only
-├── styles/           Design-system tokens
+├── styles/           Tokens, document base, and shared component styles
 └── types/            Shared content contracts
 ```
 
 Dependency flow stays one-way: pages compose sections, sections use shared UI and data, and shared modules do not import route code.
 
-The existing `src/index.css` remains the visual compatibility layer. `src/globals.css` activates Tailwind and design-system tokens first, then loads that stylesheet last to preserve the established interface exactly while future work migrates incrementally.
+`src/globals.css` loads Tailwind, design tokens, document base styles, and CSS for shared components. Page and section-specific presentation lives with its TSX owner as Tailwind classes. Shared CSS retains the navigation notch animation and reusable page/section patterns.
 
 ## Development
 
