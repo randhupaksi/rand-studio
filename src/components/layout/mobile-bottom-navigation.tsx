@@ -22,6 +22,9 @@ const NAVIGATION_ACTIVE_NOTCH_HALF_WIDTH = 46;
 const NAVIGATION_ACTIVE_NOTCH_CONTROL_OFFSET = 18;
 
 function buildNavigationFramePath(activeIndex: number) {
+  if (activeIndex < 0) {
+    return `M 0 ${NAVIGATION_TOP_EDGE} H ${NAVIGATION_VIEWBOX_WIDTH} V ${NAVIGATION_VIEWBOX_HEIGHT} H 0 Z`;
+  }
   const activeCenter = activeIndex * 100 + 50;
   const notchStart = activeCenter - NAVIGATION_ACTIVE_NOTCH_HALF_WIDTH;
   const notchEnd = activeCenter + NAVIGATION_ACTIVE_NOTCH_HALF_WIDTH;
@@ -48,7 +51,7 @@ export function MobileBottomNavigation() {
   const resolvedActiveIndex = activeIndex === -1 ? 0 : activeIndex;
   const activeNavigation = primaryNavigation[resolvedActiveIndex];
   const ActiveIcon = activeNavigation.icon;
-  const navigationFramePath = buildNavigationFramePath(resolvedActiveIndex);
+  const navigationFramePath = buildNavigationFramePath(activeIndex);
 
   useLayoutEffect(() => {
     const ctx = gsap.context(() => {
@@ -99,7 +102,7 @@ export function MobileBottomNavigation() {
           <path d={navigationFramePath} fill="var(--plum-2)" stroke="var(--line)" strokeWidth="2" vectorEffect="non-scaling-stroke" />
         </svg>
 
-        <span ref={activeIndicatorRef} aria-hidden="true" className="mobile-bottom-navigation__indicator">
+        <span ref={activeIndicatorRef} aria-hidden="true" className="mobile-bottom-navigation__indicator" style={{ visibility: activeIndex < 0 ? "hidden" : "visible" }}>
           <span className="mobile-bottom-navigation__indicator-ring">
             <span className="mobile-bottom-navigation__indicator-core">
               <ActiveIcon key={activeNavigation.href} size={20} strokeWidth={2.35} className="mobile-bottom-navigation__active-icon" />
