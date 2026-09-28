@@ -10,47 +10,47 @@ export function FaqPage() {
         eyebrow="Pertanyaan, dijawab dengan jelas"
         title={
           <>
-            Detail yang penting
+            Biar makin jelas
             <br />
             {" "}
-            <em>sebelum kamu mulai</em>
+            <em>Sebelum mulai</em>
           </>
         }
         intro="Batas praktis di balik scope, ownership, content, dan launch."
       />
-      <section className="faq-section section-pad paper-section">
-        <div className="faq-aside">
-          <span>01 / FAQ</span>
-          <h2>Jawaban yang jelas</h2>
-          <p>
+      <section className="faq-section section-pad paper-section grid grid-cols-[.5fr_1fr] items-start gap-[8vw] max-[760px]:grid-cols-1">
+        <div className="faq-aside sticky top-[120px] border border-[var(--paper-line)] p-8 max-[760px]:static">
+          <span className="font-mono text-[.7rem] leading-none">01 / FAQ</span>
+          <h2 className="mt-20 mb-4 text-5xl tracking-[-.055em] max-[760px]:mt-8 max-[760px]:text-4xl">Jawaban yang jelas</h2>
+          <p className="text-paper-muted">
             Kalau situasimu berbeda, brief adalah tempat yang tepat untuk
             menambahkan konteks.
           </p>
         </div>
-        <div className="faq-list">
+        <div className="faq-list border-t border-[var(--paper-line)]">
           {faqs.map((item, index) => (
-            <details key={item.question} data-reveal>
-              <summary>
-                <span>0{index + 1}</span>
+            <details className="group border-b border-[var(--paper-line)]" key={item.question} data-reveal>
+              <summary className="grid cursor-pointer list-none grid-cols-[55px_1fr_auto] items-center gap-4 py-[1.7rem] text-[1.3rem] font-semibold tracking-[-.025em] [&::-webkit-details-marker]:hidden max-[760px]:grid-cols-[36px_1fr_auto] max-[760px]:text-[1.1rem]">
+                <span className="font-mono text-[.7rem] leading-none">0{index + 1}</span>
                 {item.question}
-                <span className="faq-icon" aria-hidden="true">
+                <span className="faq-icon font-sans text-[1.8rem] font-light leading-none transition-transform duration-250 group-open:rotate-45" aria-hidden="true">
                   +
                 </span>
               </summary>
-              <p>{item.answer}</p>
+              <p className="m-0 max-w-[700px] pb-8 pl-[55px] text-paper-muted max-[760px]:pl-9">{item.answer}</p>
             </details>
           ))}
         </div>
       </section>
-      <section className="scope-note section-pad coral-section">
+      <section className="scope-note section-pad coral-section grid grid-cols-[1fr_auto] items-end gap-12 max-[760px]:grid-cols-1">
         <SectionIntro
           eyebrow="Masih menentukan pilihan?"
           title={
             <>
-              Kamu tidak harus memilih
+              Pilih arah
               <br />
               {" "}
-              <em>sendirian</em>
+              <em>Bersama kami</em>
             </>
           }
           copy="Ceritakan situasinya, lalu RandStudio akan merekomendasikan titik mulai yang paling masuk akal."

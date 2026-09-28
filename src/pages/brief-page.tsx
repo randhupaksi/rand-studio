@@ -8,10 +8,10 @@ export function BriefPage() {
         eyebrow="Project brief"
         title={
           <>
-            Mulai dari pertanyaan
+            Ceritakan idemu
             <br />
             {" "}
-            <em>bangun website yang tepat</em>
+            <em>Temukan arahnya</em>
           </>
         }
         intro="Ini adalah fit check, bukan komitmen. Ceritakan yang sudah kamu tahu sekarang; bagian yang belum jelas bisa kita bahas bersama."
