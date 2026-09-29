@@ -12,6 +12,7 @@ export interface ServiceOffering {
   bestFor: string;
   includes: string[];
   accent: ServiceAccent;
+  featured?: boolean;
 }
 
 export interface ProcessStep {
