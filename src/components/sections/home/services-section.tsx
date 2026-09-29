@@ -5,6 +5,8 @@ import { SectionIntro } from "@/components/ui/section-intro";
 import { services } from "@/data/services";
 
 export function ServicesSection() {
+  const featuredServices = services.filter((service) => service.featured);
+
   return (
     <section className="services-home section-pad bg-ink">
       <SectionIntro
@@ -19,10 +21,10 @@ export function ServicesSection() {
             <em>Bangun yang tepat</em>
           </>
         }
-        copy="Layanan yang fokus untuk mengubah bahan mentah menjadi online presence yang berguna dan mudah diingat."
+        copy="Dari website sampai desain dan bimbingan web, pilih dukungan yang cocok untuk ide atau project-mu."
       />
       <div className="service-rows mt-20 mb-12 border-t border-[var(--line)]">
-        {services.slice(0, 3).map((service) => (
+        {featuredServices.map((service) => (
           <Link
             to="/services"
             className={`service-row accent-${service.accent} grid grid-cols-[70px_.7fr_1fr_auto] items-center gap-6 border-b border-[var(--line)] py-[2.2rem] text-studio-white no-underline transition-[padding,color] duration-300 hover:px-[1.2rem] max-[760px]:grid-cols-[45px_1fr_auto] ${service.accent === "lime" ? "hover:text-lime" : service.accent === "violet" ? "hover:text-violet-bright" : "hover:text-blue"}`}
