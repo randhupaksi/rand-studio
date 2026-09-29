@@ -83,3 +83,6 @@
   .services-page-hero .page-hero-actions__row .button { width: 100%; min-width: 0; padding-inline: .65rem; font-size: .78rem; white-space: nowrap; }
   #brief-form, #brief-result { scroll-margin-top: 1.5rem; }
 }
+@media (max-width: 420px) {
+  .services-page-hero .page-hero-actions__row { grid-template-columns: 1fr; }
+}

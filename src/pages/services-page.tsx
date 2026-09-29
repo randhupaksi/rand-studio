@@ -22,7 +22,7 @@ export function ServicesPage() {
         }
         intro="Website, desain Figma, materi visual, atau bimbingan project web. Pilih bentuk bantuan yang sesuai dengan kebutuhanmu."
         actions={
-          <div className="page-hero-actions__row flex flex-wrap gap-[.8rem] max-[760px]:mx-auto max-[760px]:grid max-[760px]:w-[min(100%,25rem)] max-[760px]:grid-cols-2 max-[760px]:gap-[.55rem] max-[760px]:[&_.button]:min-w-0 max-[760px]:[&_.button]:w-full max-[760px]:[&_.button]:px-[.65rem] max-[760px]:[&_.button]:text-[.78rem] max-[760px]:[&_.button]:whitespace-nowrap">
+          <div className="page-hero-actions__row flex flex-wrap gap-[.8rem] max-[760px]:mx-auto max-[760px]:grid max-[760px]:w-[min(100%,25rem)] max-[760px]:gap-[.55rem] max-[760px]:[&_.button]:min-w-0 max-[760px]:[&_.button]:w-full max-[760px]:[&_.button]:px-[.65rem] max-[760px]:[&_.button]:text-[.78rem] max-[760px]:[&_.button]:whitespace-nowrap">
             <ButtonLink to="/brief">Mulai project</ButtonLink>
             <ButtonLink to="/products" tone="outline">Jelajahi RandFolio</ButtonLink>
           </div>
