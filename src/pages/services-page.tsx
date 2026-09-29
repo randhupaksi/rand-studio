@@ -5,6 +5,8 @@ import { SectionIntro } from "@/components/ui/section-intro";
 import { services } from "@/data/services";
 
 export function ServicesPage() {
+  const featuredServices = services.filter((service) => service.featured);
+
   return (
     <>
       <PageHero
@@ -12,13 +14,13 @@ export function ServicesPage() {
         eyebrow="Services"
         title={
           <>
-            Built With
+            Design, build,
             <br />
             {" "}
-            <em>Clear Direction</em>
+            <em>and learn</em>
           </>
         }
-        intro="Setup template, custom website, atau strategi—pilih bantuan yang tepat untuk kebutuhanmu."
+        intro="Website, desain Figma, materi visual, atau bimbingan project web. Pilih bentuk bantuan yang sesuai dengan kebutuhanmu."
         actions={
           <div className="page-hero-actions__row flex flex-wrap gap-[.8rem] max-[760px]:mx-auto max-[760px]:grid max-[760px]:w-[min(100%,25rem)] max-[760px]:grid-cols-2 max-[760px]:gap-[.55rem] max-[760px]:[&_.button]:min-w-0 max-[760px]:[&_.button]:w-full max-[760px]:[&_.button]:px-[.65rem] max-[760px]:[&_.button]:text-[.78rem] max-[760px]:[&_.button]:whitespace-nowrap">
             <ButtonLink to="/brief">Mulai project</ButtonLink>
@@ -26,21 +28,17 @@ export function ServicesPage() {
           </div>
         }
         aside={
-          <div className="service-hero-map mt-8 grid w-full grid-cols-3 border-t border-b border-white/30 text-left max-[760px]:mt-6 max-[760px]:grid-cols-1">
+          <div className="service-hero-map mt-8 grid w-full grid-cols-2 border-t border-b border-white/30 text-left max-[760px]:mt-6 max-[760px]:grid-cols-1">
             <div className="service-hero-map__intro col-[1/-1] grid gap-[.7rem] py-4 pb-[1.35rem]">
               <span className="font-mono text-[.7rem] leading-[1.2] tracking-[.1em] text-lime uppercase">Cara kita bisa bekerja sama</span>
-              <p className="m-0 max-w-96 text-[.9rem] leading-[1.55] text-white/60">Mulai dari level arahan yang benar-benar dibutuhkan website-mu.</p>
+              <p className="m-0 max-w-96 text-[.9rem] leading-[1.55] text-white/60">Pilih layanan inti, lalu sesuaikan detailnya dengan kebutuhan project-mu.</p>
             </div>
-            {[
-              ["01", "Setup template", "Buat RandFolio terasa milikmu"],
-              ["02", "Custom website", "Bentuk digital presence yang lebih jelas"],
-              ["03", "Strategi website", "Ubah ide yang tersebar menjadi plan yang berguna"],
-            ].map(([number, title, description], index) => (
-              <a href={`#service-${number}`} className={`service-hero-map__item group grid grid-cols-[2rem_minmax(0,1fr)_1rem] items-start gap-4 border-t border-white/20 px-5 py-[1.15rem] text-inherit no-underline transition-colors duration-250 hover:bg-white/6 focus-visible:bg-white/6 max-[760px]:px-0 ${index > 0 ? "border-l border-l-white/20 max-[760px]:border-l-0" : ""}`} data-hero-reveal key={number}>
-                <span className="font-mono text-[.7rem] leading-[1.2] tracking-[.1em] text-lime uppercase">{number}</span>
+            {featuredServices.map((service, index) => (
+              <a href={`#service-${service.number}`} className={`service-hero-map__item group grid grid-cols-[2rem_minmax(0,1fr)_1rem] items-start gap-4 border-t border-white/20 px-5 py-[1.15rem] text-inherit no-underline transition-colors duration-250 hover:bg-white/6 focus-visible:bg-white/6 max-[760px]:px-0 ${index % 2 === 1 ? "border-l border-l-white/20 max-[760px]:border-l-0" : ""}`} data-hero-reveal key={service.number}>
+                <span className="font-mono text-[.7rem] leading-[1.2] tracking-[.1em] text-lime uppercase">{service.number}</span>
                 <div>
-                  <strong className="block text-[1.1rem] tracking-[-.035em]">{title}</strong>
-                  <p className="mt-[.35rem] mb-0 text-[.82rem] leading-[1.55] text-white/60">{description}</p>
+                  <strong className="block text-[1.1rem] tracking-[-.035em]">{service.title}</strong>
+                  <p className="mt-[.35rem] mb-0 text-[.82rem] leading-[1.55] text-white/60">{service.summary}</p>
                 </div>
                 <ArrowRight aria-hidden="true" size={16} className="text-lime transition-transform duration-250 group-hover:translate-x-1" />
               </a>

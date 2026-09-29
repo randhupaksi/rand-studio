@@ -1,3 +1,4 @@
+import { ArrowRight } from "lucide-react";
 import { ButtonLink } from "@/components/ui/button-link";
 import { PageHero } from "@/components/ui/page-hero";
 import { SectionIntro } from "@/components/ui/section-intro";
@@ -7,6 +8,7 @@ export function FaqPage() {
   return (
     <>
       <PageHero
+        className="faq-page-hero"
         eyebrow="Pertanyaan, dijawab dengan jelas"
         title={
           <>
@@ -16,9 +18,23 @@ export function FaqPage() {
             <em>Sebelum mulai</em>
           </>
         }
-        intro="Batas praktis di balik scope, ownership, content, dan launch."
+        intro="Cari tahu apa yang termasuk dalam layanan, bagaimana scope dan biaya dibahas, serta apa yang perlu disiapkan sebelum mulai."
+        aside={
+          <div className="faq-topic-index" aria-label="Topik pertanyaan">
+            <p className="font-mono text-[.68rem] leading-none tracking-[.12em] uppercase">Di halaman ini</p>
+            <span><b>01</b> Layanan &amp; kecocokan</span>
+            <span><b>02</b> Biaya &amp; kepemilikan</span>
+            <span><b>03</b> RandFolio &amp; teknis</span>
+          </div>
+        }
+        actions={
+          <a className="button button-lime" href="#faq-list">
+            Cari jawaban
+            <ArrowRight aria-hidden="true" size={18} />
+          </a>
+        }
       />
-      <section className="faq-section section-pad paper-section grid grid-cols-[.5fr_1fr] items-start gap-[8vw] max-[760px]:grid-cols-1">
+      <section id="faq-list" className="faq-section section-pad paper-section grid grid-cols-[.5fr_1fr] items-start gap-[8vw] max-[760px]:grid-cols-1">
         <div className="faq-aside sticky top-[120px] border border-[var(--paper-line)] p-8 max-[760px]:static">
           <span className="font-mono text-[.7rem] leading-none">01 / FAQ</span>
           <h2 className="mt-20 mb-4 text-5xl tracking-[-.055em] max-[760px]:mt-8 max-[760px]:text-4xl">Jawaban yang jelas</h2>

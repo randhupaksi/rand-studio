@@ -7,6 +7,7 @@ export function WorkPage() {
   return (
     <>
       <PageHero
+        className="work-page-hero"
         eyebrow="Work dan bukti"
         title={
           <>
@@ -16,9 +17,21 @@ export function WorkPage() {
             <em>Kenali prosesnya</em>
           </>
         }
-        intro="RandStudio dimulai dari craft product yang bisa dilihat dan proses yang terbuka. Hasil client hanya akan dipublikasikan dengan konteks dan izin yang akurat."
+        intro="Lihat satu product yang dibangun langsung di RandStudio, lalu kenali keputusan dan proses di baliknya. Karya client akan ditampilkan saat konteks dan izinnya jelas."
+        aside={
+          <div className="work-proof-card">
+            <span className="font-mono text-[.68rem] leading-none tracking-[.12em] text-[var(--lime)] uppercase">
+              Bukti product · 01
+            </span>
+            <strong>RandFolio</strong>
+            <p>Fondasi portfolio personal yang memperlihatkan arah, interface, dan implementasi dalam satu sistem.</p>
+            <ButtonLink to="/products" tone="outline" className="mt-5">
+              Lihat RandFolio
+            </ButtonLink>
+          </div>
+        }
       />
-      <section className="work-primary section-pad paper-section grid grid-cols-[.3fr_.8fr_1fr] items-center gap-[5vw] max-[1080px]:grid-cols-[.2fr_1fr] max-[1080px]:[&>div:last-child]:col-start-2 max-[760px]:grid-cols-1 max-[760px]:[&>div:last-child]:col-auto">
+      <section id="work-primary" className="work-primary section-pad paper-section grid grid-cols-[.3fr_.8fr_1fr] items-center gap-[5vw] max-[1080px]:grid-cols-[.2fr_1fr] max-[1080px]:[&>div:last-child]:col-start-2 max-[760px]:grid-cols-1 max-[760px]:[&>div:last-child]:col-auto">
         <div className="work-index font-mono text-[.72rem] font-semibold leading-[1.2] tracking-[.14em] uppercase">01 / PRODUCT SYSTEM</div>
         <div className="work-copy" data-reveal>
           <p className="font-mono text-[.7rem] leading-none text-[#6a6268] uppercase">RandFolio</p>

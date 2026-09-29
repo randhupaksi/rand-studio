@@ -7,33 +7,46 @@ export function AboutPage() {
   return (
     <>
       <PageHero
+        className="about-page-hero"
         eyebrow="Tentang RandStudio"
         title={
           <>
-            Kecil dalam tim
+            Satu studio,
             <br />
             {" "}
-            <em>Serius pada hasil</em>
+            <em>dari brief ke browser</em>
           </>
         }
-        intro="RandStudio adalah studio web independen yang dibuat Randhu untuk menghubungkan product thinking, editorial interface design, dan frontend craft."
-        aside="Fokus pada website personal, portfolio, dan digital presence yang jelas untuk kamu yang punya karya layak dipahami."
+        intro="RandStudio adalah studio digital independen untuk membantu mengubah ide menjadi website, desain interface, dan project web dengan arah yang jelas."
+        aside={
+          <div className="about-studio-profile">
+            <div className="about-studio-profile__byline">
+              <span>Pendiri &amp; penggerak</span>
+              <strong>Randhu</strong>
+            </div>
+            <p>Strategi, interface, dan frontend tetap terhubung dari brief sampai handoff.</p>
+            <ol className="about-studio-route" aria-label="Alur kerja RandStudio">
+              <li><span>01</span>Arah</li>
+              <li><span>02</span>Interface</li>
+              <li><span>03</span>Frontend</li>
+            </ol>
+          </div>
+        }
       />
       <section className="manifesto section-pad paper-section">
         <p className="eyebrow">Premisnya</p>
-        <h2 className="my-12 max-w-[1200px] text-[clamp(3.1rem,6vw,6.5rem)] leading-[.98] tracking-[-.05em] max-[760px]:text-5xl" data-reveal>
-          Karyamu lebih mudah dipahami, lebih mudah dipilih
+        <h2 className="manifesto-title" data-reveal>
+          Ide baik layak diwujudkan
         </h2>
-        <div className="manifesto-copy ml-auto grid max-w-[700px] grid-cols-2 gap-8 text-paper-muted max-[760px]:grid-cols-1" data-reveal>
+        <div className="manifesto-copy text-paper-muted" data-reveal>
           <p>
-            Itu membutuhkan lebih dari sekadar menambah section ke template.
-            Materialnya butuh hierarchy. Interface-nya butuh karakter. Hasil
-            akhirnya harus nyaman dipakai di phone nyata, kuat menghadapi content
-            sungguhan, dan memberi orang langkah berikutnya yang jelas.
+            Setiap project dimulai dari kebutuhan yang berbeda. Ada yang
+            membutuhkan website, ada yang perlu alur dan tampilan di Figma, dan
+            ada yang ingin belajar menyelesaikan project web dengan lebih paham.
           </p>
           <p>
-            RandStudio sengaja tetap fokus supaya semua hal itu bisa ditangani
-            sebagai satu masalah yang terhubung.
+            RandStudio membantu memilih langkah yang sesuai - mulai dari arahan
+            desain dan development sampai bimbingan teknis.
           </p>
         </div>
       </section>
@@ -65,16 +78,15 @@ export function AboutPage() {
         <div>
           <p className="eyebrow">Catatan dari Randhu</p>
           <h2 className="mt-8 mb-0 text-[clamp(3rem,5.5vw,6rem)] leading-[.98] tracking-[-.05em]">
-            Karya serius, tampil meyakinkan
+            Ide jelas, proses lebih terarah
           </h2>
         </div>
         <div>
           <p className="text-[#e4daf5]">
             RandStudio tumbuh dari proses membuat dan menyempurnakan digital
-            product secara langsung. Studio ini menjadi tempat untuk mengubah
-            craft tersebut menjadi layanan yang fokus: membantu kamu bergerak
-            dari material yang tersebar menuju website yang bisa kamu kirimkan
-            dengan percaya diri.
+            product secara langsung. Studio ini membantu mewujudkan ide digital
+            melalui website, desain, serta pendampingan project web yang
+            disesuaikan dengan brief.
           </p>
           <ButtonLink to="/brief" tone="paper" className="mt-8" reveal>
             Ceritakan project-mu
