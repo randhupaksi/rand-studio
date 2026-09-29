@@ -7,8 +7,8 @@ export function SiteFooter() {
   return (
     <footer className="site-footer">
       <div className="footer-lead">
-        <p className="eyebrow" data-cta-reveal>Tempat yang lebih jelas untuk karyamu</p>
-        <h2 data-cta-reveal>Siap mulai ceritamu?</h2>
+        <p className="eyebrow" data-cta-reveal>Website, desain, dan bimbingan web</p>
+        <h2 data-cta-reveal>Mulai dari kebutuhanmu.</h2>
         <Link className="text-link on-dark" data-cta-reveal to="/brief">
           Mulai dari brief singkat <ArrowRight size={18} />
         </Link>
@@ -16,8 +16,8 @@ export function SiteFooter() {
       <div className="footer-grid">
         <BrandMark />
         <p>
-          Studio digital independen untuk website personal, portfolio, dan
-          landing page yang punya arah.
+          Studio digital independen untuk pembuatan website, desain digital,
+          dan bimbingan project web.
         </p>
         <nav aria-label="Navigasi footer">
           {navigation.map((item) => (

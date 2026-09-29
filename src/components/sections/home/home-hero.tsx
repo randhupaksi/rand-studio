@@ -10,12 +10,12 @@ export function HomeHero() {
           Studio digital independen
         </p>
         <h1 className="m-0 max-w-[920px] text-[clamp(3.8rem,7.3vw,8.4rem)] leading-[.94] tracking-[-.045em] [&_span]:block [&_em]:block [&_em]:text-violet-bright max-[760px]:text-[clamp(3.1rem,15vw,5rem)] max-[760px]:leading-[.98] max-[760px]:tracking-[-.035em]" data-hero-reveal>
-          <span>Your work</span> <em>Made clear</em>
+          <span>Digital ideas</span> <em>Made tangible</em>
         </h1>
         <p className="hero-intro mt-8 mb-0 max-w-[650px] text-[clamp(1rem,1.4vw,1.25rem)] text-muted max-[760px]:mt-6" data-hero-reveal>
-          RandStudio membantu menyusun cerita, layanan, dan karya pilihanmu
-          menjadi website personal yang terasa matang, mudah dipahami, dan siap
-          dipakai.
+          RandStudio membantu mewujudkan website, desain digital, dan project
+          web - dengan arah yang jelas, hasil yang rapi, dan proses yang mudah
+          dipahami.
         </p>
         <div className="hero-actions mt-8 flex flex-wrap gap-[.8rem] max-[760px]:grid max-[760px]:[&_.button]:w-full" data-hero-reveal>
           <ButtonLink to="/brief">Mulai project</ButtonLink>

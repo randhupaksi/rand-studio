@@ -2,16 +2,16 @@ import { SectionIntro } from "@/components/ui/section-intro";
 
 const problems = [
   [
-    "Halaman yang masih kosong",
-    "Kamu tahu karyamu, tetapi belum tahu cara mengubahnya menjadi cerita website yang fokus.",
+    "Ide project belum punya bentuk",
+    "Kamu punya kebutuhan atau brief, tetapi masih bingung mulai dari desain, struktur, atau kode.",
   ],
   [
-    "Terlalu banyak yang ingin dijelaskan",
-    "Semuanya terasa penting, sehingga pengunjung harus mencari intinya sendiri.",
+    "Tampilan belum terasa satu arah",
+    "Website, prototype, dan materi visual perlu menyampaikan pesan dengan lebih konsisten.",
   ],
   [
-    "Website yang tidak kunjung launch",
-    "Design, copy, teknologi, dan launch berubah menjadi empat masalah yang terpisah.",
+    "Belajar web terasa mentok",
+    "Debugging dan konsep yang belum jelas bisa membuat tugas atau project sulit dilanjutkan.",
   ],
 ];
 
@@ -23,13 +23,13 @@ export function ProblemSection() {
         eyebrow="Masalah sebenarnya"
         title={
           <>
-            Karyamu sudah jelas
+            Ide dan project-mu
             <br />
             {" "}
-            <em>Tampilkan lebih tepat</em>
+            <em>butuh arah yang tepat</em>
           </>
         }
-        copy="Link yang tersebar, case study yang belum selesai, dan profile yang generik membuat karya bagus lebih sulit dipahami dari yang seharusnya."
+        copy="Setiap kebutuhan berbeda: ada yang perlu dibangun, dirancang, atau dipahami langkah demi langkah. Mulai dari tantangan yang sedang kamu hadapi."
       />
       <div className="problem-list mt-[clamp(4rem,8vw,8rem)] border-t border-[var(--paper-line)] max-[760px]:mt-12">
         {problems.map(([title, copy], index) => (
