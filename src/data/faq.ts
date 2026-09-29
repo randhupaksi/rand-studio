@@ -2,9 +2,9 @@ import type { FaqItem } from "@/types/content";
 
 export const faqs: FaqItem[] = [
   {
-    question: "Apakah copy website harus sudah selesai sebelum mulai?",
+    question: "Apakah brief dan material harus sudah siap sebelum mulai?",
     answer:
-      "Tidak. Catatan kasar, profile yang sudah ada, link project, dan percakapan yang jelas sudah cukup untuk mulai. Arah content adalah bagian dari proses, sementara kedalaman penulisan mengikuti scope yang disepakati.",
+      "Tidak. Catatan kasar, referensi, link project, atau gambaran tugas sudah cukup untuk memulai percakapan. Detail kebutuhan, material, dan scope akan diperjelas sebelum kerja dimulai.",
   },
   {
     question: "Apakah RandFolio hanya template yang bisa di-download?",
@@ -15,6 +15,26 @@ export const faqs: FaqItem[] = [
     question: "Apa bedanya custom website dan setup template?",
     answer:
       "Setup template dimulai dari sistem content dan interface yang sudah tersedia. Custom website dimulai dari tujuan spesifikmu dan bisa mengubah information architecture, arah visual, serta interaction model dengan lebih mendalam.",
+  },
+  {
+    question: "Jenis website apa yang bisa dibuat?",
+    answer:
+      "Scope dapat mencakup website statis atau dinamis, frontend saja, maupun full stack. Kebutuhan fitur, integrasi, dan batas teknis akan dibahas dulu sebelum rekomendasi dan kesepakatan scope.",
+  },
+  {
+    question: "Apakah tersedia desain UI/UX dan prototype Figma?",
+    answer:
+      "Ya. Scope dapat berupa penyusunan alur, mockup layar, dan prototype klik di Figma. Jumlah layar dan kedalaman prototype disepakati berdasarkan brief.",
+  },
+  {
+    question: "Apakah RandStudio mengerjakan tugas sekolah atau kuliah untuk saya?",
+    answer:
+      "Layanan ini berupa bimbingan: membantu memahami brief, memecah langkah, debugging, dan review sambil menjelaskan konsepnya. Tujuannya agar kamu tetap memahami dan mampu menjelaskan project yang kamu kerjakan.",
+  },
+  {
+    question: "Desain visual digital apa yang tersedia?",
+    answer:
+      "Materi yang dapat dibahas di brief mencakup poster, banner, dan konten media sosial. Format, jumlah materi, ukuran, serta file akhir disepakati sesuai kebutuhan.",
   },
   {
     question: "Berapa biaya sebuah project?",

@@ -61,7 +61,7 @@ export function BriefExperience() {
   );
   const summary = useMemo(
     () =>
-      `BRIEF PROJECT RANDSTUDIO\n\nNama: ${data.name}\nEmail: ${data.email}\nProject: ${data.projectType}\nTimeline pilihan: ${data.timeline || "Fleksibel / belum yakin"}\nKonteks budget: ${data.budget || "Belum diisi"}\n\nWebsite ini perlu membantu:\n${data.goal}\n\nWebsite ini berbicara kepada:\n${data.audience}\n\nMaterial yang tersedia:\n${data.material || "Belum tersedia"}`,
+      `BRIEF PROJECT RANDSTUDIO\n\nNama: ${data.name}\nEmail: ${data.email}\nProject: ${data.projectType}\nTimeline pilihan: ${data.timeline || "Fleksibel / belum yakin"}\nKonteks budget: ${data.budget || "Belum diisi"}\n\nProject ini perlu membantu:\n${data.goal}\n\nPengguna atau penerima hasil:\n${data.audience}\n\nMaterial yang tersedia:\n${data.material || "Belum tersedia"}`,
     [data],
   );
   const mailto = studioEmail
@@ -154,37 +154,40 @@ export function BriefExperience() {
               <option value="" disabled>
                 Pilih arah yang paling mendekati
               </option>
-              <option>Setup template</option>
-              <option>Custom website</option>
+              <option>Pembuatan website (statis atau dinamis)</option>
+              <option>UI/UX design di Figma</option>
+              <option>Desain visual digital</option>
+              <option>Bimbingan tugas atau project web</option>
+              <option>Setup RandFolio atau template</option>
               <option>Strategi website</option>
               <option>Handover source code</option>
-              <option>Maintenance</option>
+              <option>Maintenance website</option>
               <option>Belum yakin</option>
             </select>
           </label>
           <div className="form-heading mt-[3.2rem] mb-6 grid grid-cols-[80px_1fr] border-t border-[var(--paper-line)] pt-6 max-[760px]:grid-cols-1 max-[760px]:gap-[.6rem]">
             <span className="font-mono text-[.7rem] leading-[1.6]">02 / 03</span>
             <div>
-              <h2 className="mt-0 mb-[.3rem] text-[1.8rem] tracking-[-.04em]">Arah website-mu</h2>
-              <p className="m-0 text-[.88rem] text-paper-muted">Fokus pada hasil yang kamu inginkan, bukan solusi teknisnya.</p>
+              <h2 className="mt-0 mb-[.3rem] text-[1.8rem] tracking-[-.04em]">Arah project-mu</h2>
+              <p className="m-0 text-[.88rem] text-paper-muted">Ceritakan hasil yang kamu butuhkan, bukan hanya solusi teknisnya.</p>
             </div>
           </div>
           <label className="field-primary">
-            Tujuan website-mu (wajib)
+            Kebutuhan atau tujuan project (wajib)
             <textarea
               required
               value={data.goal}
               onChange={(event) => update("goal", event.target.value)}
-              placeholder="Contoh: mendapat inquiry freelance, mendukung lamaran kerja, atau menampilkan karyamu dengan jelas."
+              placeholder="Contoh: membuat website usaha, merancang alur aplikasi, menyiapkan materi visual, atau memahami tugas web."
             />
           </label>
           <label>
-            Siapa audiensmu? (wajib)
+            Siapa pengguna atau penerima hasilnya? (wajib)
             <textarea
               required
               value={data.audience}
               onChange={(event) => update("audience", event.target.value)}
-              placeholder="Calon client, recruiter, collaborator, atau audiens spesifik lainnya."
+              placeholder="Pengguna website, audiens desain, atau konteks tugas dan kriteria dari sekolah/kampus."
             />
           </label>
           <label>

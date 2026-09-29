@@ -4,21 +4,21 @@ export const process: ProcessStep[] = [
   {
     number: "01",
     title: "Temukan intinya",
-    copy: "Kita memperjelas audiens, tujuan, dan material yang memang layak dipertahankan.",
+    copy: "Kita memperjelas brief, tujuan, pengguna, dan material yang sudah tersedia.",
   },
   {
     number: "02",
     title: "Bentuk ceritanya",
-    copy: "Content-mu disusun menjadi struktur halaman yang terarah, bukan daftar semua hal.",
+    copy: "Kebutuhan project diterjemahkan menjadi prioritas, alur, atau rencana pengerjaan yang terarah.",
   },
   {
     number: "03",
-    title: "Bangun dengan karakter",
-    copy: "Design, responsive behavior, dan motion dikembangkan sebagai satu sistem yang utuh.",
+    title: "Rancang atau kerjakan bersama",
+    copy: "Website dan desain dibuat mengikuti scope, sementara bimbingan membantu kamu memahami langkah dan kode.",
   },
   {
     number: "04",
-    title: "Rapikan dan luncurkan",
-    copy: "Kita meninjau pengalaman nyata, merapikan detailnya, lalu menyiapkan handoff yang jelas.",
+    title: "Tinjau dan rapikan",
+    copy: "Kita meninjau hasil sesuai tujuan project, merapikan detail, dan menyiapkan handoff atau langkah belajarnya.",
   },
 ];
