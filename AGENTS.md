@@ -41,13 +41,14 @@ Routes are composed in `src/App.tsx` beneath the shared `RootLayout`:
 
 - `/` - home narrative: hero, problem framing, services, website approach, process, proof, founder, closing CTA.
 - `/services` - service scope, fit, included work, and scope-first CTA.
-- `/work` - honest product proof and visible process. Client-work space is intentionally reserved for verified future work.
+- `/profile` - Randhu Paksi Membumi's founder profile, direct working approach, and project CTA.
+- `/work` - legacy route that redirects to `/profile`.
 - `/about` - studio premise, working principles, founder context, and CTA.
 - `/faq` - answers about content readiness, custom vs template work, pricing, hosting, ownership, and outcome guarantees.
 - `/brief` - project fit-check/brief preparation flow; this is not a commitment or backend submission.
 - `*` - not-found page with a return-home action.
 
-The shared header links to Services, Work, About, and FAQ; the prominent CTA and footer lead to `/brief`. Keep route definitions, navigation data, CTA destinations, and page content synchronized. Check both desktop and mobile navigation when editing shared layout.
+The shared header links to Services, Profile, About, and FAQ; the prominent CTA and footer lead to `/brief`. Keep route definitions, navigation data, CTA destinations, and page content synchronized. Check both desktop and mobile navigation when editing shared layout.
 
 ## Project brief: current behavior and privacy contract
 
@@ -126,7 +127,7 @@ Responsive rules live in `src/index.css`, currently with principal breakpoints a
 - Explain differences in scope plainly (template setup vs custom work vs strategy vs source handover vs maintenance).
 - Avoid guarantees of employment, leads, growth, conversion, or commercial success. A website may improve clarity and presentation, not guarantee outcomes.
 - Describe domain/hosting as explicit proposal decisions; third-party recurring costs are separate unless a verified scope says otherwise.
-- Maintain the distinction between a product preview/product proof and client case study. Work page explicitly reserves space for future client work.
+- Maintain the distinction between a product preview/product proof and client case study. The Profile page introduces the founder without presenting personal history as client-work evidence.
 - Keep FAQ answers consistent with service data, product options, brief behavior, and ownership terms.
 - Preserve the current English-language public-site voice unless asked to translate or localize. Be precise and human; avoid vague hype and unsupported superlatives.
 - When user-supplied facts are ambiguous or materially affect a commercial promise, ask rather than inventing details.

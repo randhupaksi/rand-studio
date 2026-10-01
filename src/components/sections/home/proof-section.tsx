@@ -27,8 +27,8 @@ export function ProofSection() {
           </article>
         ))}
       </div>
-      <ButtonLink to="/work" tone="outline" reveal>
-        Lihat buktinya
+      <ButtonLink to="/profile" tone="outline" reveal>
+        Kenali pemilik studio
       </ButtonLink>
     </section>
   );

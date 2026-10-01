@@ -10,7 +10,8 @@ The business is positioned around clear website direction and delivery, not just
 | --- | --- |
 | `/` | Studio positioning, services, process, proof, founder, and project CTA |
 | `/services` | Service offers, fit, and included work |
-| `/work` | Publicly shareable client work when available, with an honest note when none is published |
+| `/profile` | Randhu Paksi Membumi's profile, direct working approach, and project CTA |
+| `/work` | Legacy route that redirects to `/profile` |
 | `/about` | Studio principles and founder context |
 | `/faq` | Common scope, ownership, pricing, and hosting questions |
 | `/brief` | Prepare a project brief locally, then copy it or open an email draft |

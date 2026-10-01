@@ -1,6 +1,6 @@
 import { useLayoutEffect, useRef, useState } from "react";
 import gsap from "gsap";
-import { BriefcaseBusiness, CircleHelp, House, Sparkles, UserRound } from "lucide-react";
+import { CircleHelp, House, Sparkles, UserRound } from "lucide-react";
 import { NavLink, useLocation } from "react-router-dom";
 
 import { navigation } from "@/data/navigation";
@@ -8,7 +8,7 @@ import { cn } from "@/lib/utils";
 
 const navigationIcons = {
   "/services": Sparkles,
-  "/work": BriefcaseBusiness,
+  "/profile": UserRound,
   "/about": UserRound,
   "/faq": CircleHelp,
 };
