@@ -1,16 +1,25 @@
 import { useLayoutEffect, useRef, useState } from "react";
 import gsap from "gsap";
-import { BriefcaseBusiness, FileText, House, Layers3, Sparkles } from "lucide-react";
+import { BriefcaseBusiness, CircleHelp, House, Sparkles, UserRound } from "lucide-react";
 import { NavLink, useLocation } from "react-router-dom";
 
+import { navigation } from "@/data/navigation";
 import { cn } from "@/lib/utils";
+
+const navigationIcons = {
+  "/services": Sparkles,
+  "/work": BriefcaseBusiness,
+  "/about": UserRound,
+  "/faq": CircleHelp,
+};
 
 const primaryNavigation = [
   { label: "Home", href: "/", icon: House },
-  { label: "RandFolio", href: "/products", icon: Layers3 },
-  { label: "Services", href: "/services", icon: Sparkles },
-  { label: "Work", href: "/work", icon: BriefcaseBusiness },
-  { label: "Brief", href: "/brief", icon: FileText },
+  ...navigation.map(({ label, to }) => ({
+    label,
+    href: to,
+    icon: navigationIcons[to as keyof typeof navigationIcons],
+  })),
 ];
 
 const NAVIGATION_ITEM_COUNT = primaryNavigation.length;

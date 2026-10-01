@@ -4,6 +4,6 @@
 @import "./styles/base.css" layer(base);
 @import "./styles/navigation.css" layer(components);
 @import "./styles/controls.css" layer(components);
-@import "./styles/preview.css" layer(components);
+@import "./styles/website-preview.css" layer(components);
 @import "./styles/sections.css" layer(components);
 @import "./styles/footer.css" layer(components);

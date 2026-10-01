@@ -1,6 +1,6 @@
 import { ArrowDownRight } from "lucide-react";
 import { ButtonLink } from "@/components/ui/button-link";
-import { ProductPreview } from "@/components/ui/product-preview";
+import { WebsitePreview } from "@/components/ui/website-preview";
 
 export function HomeHero() {
   return (
@@ -19,8 +19,8 @@ export function HomeHero() {
         </p>
         <div className="hero-actions mt-8 flex flex-wrap gap-[.8rem] max-[760px]:grid max-[760px]:[&_.button]:w-full" data-hero-reveal>
           <ButtonLink to="/brief">Mulai project</ButtonLink>
-          <ButtonLink to="/products" tone="outline">
-            Jelajahi RandFolio
+          <ButtonLink to="/services" tone="outline">
+            Lihat layanan
           </ButtonLink>
         </div>
       </div>
@@ -29,9 +29,9 @@ export function HomeHero() {
           <span>01</span>
           <span>Produk utama</span>
         </div>
-        <ProductPreview compact />
-        <div className="hero-orbit orbit-a absolute top-[32%] -right-4 z-4 rotate-[-2deg] border border-ink bg-lime px-4 py-3 font-sans text-xs font-semibold leading-none text-ink shadow-[6px_6px_0_var(--ink)] max-[760px]:top-1/4 max-[760px]:-right-[.6rem]">Arah yang jelas</div>
-        <div className="hero-orbit orbit-b absolute bottom-[10%] -left-6 z-4 rotate-[3deg] border border-ink bg-blue px-4 py-3 font-sans text-xs font-semibold leading-none text-ink shadow-[6px_6px_0_var(--ink)] max-[760px]:-left-2">Siap menyesuaikan</div>
+        <WebsitePreview />
+        <div className="hero-orbit absolute top-[32%] -right-4 z-4 rotate-[-2deg] border border-ink bg-lime px-4 py-3 font-sans text-xs font-semibold leading-none text-ink shadow-[6px_6px_0_var(--ink)] max-[760px]:top-1/4 max-[760px]:-right-[.6rem]">Arah yang jelas</div>
+        <div className="hero-orbit absolute bottom-[10%] -left-6 z-4 rotate-[3deg] border border-ink bg-blue px-4 py-3 font-sans text-xs font-semibold leading-none text-ink shadow-[6px_6px_0_var(--ink)] max-[760px]:-left-2">Siap menyesuaikan</div>
       </div>
       <a className="scroll-cue absolute bottom-8 left-[max(1.25rem,calc((100vw-1420px)/2))] inline-flex items-center gap-2 text-[.82rem] text-muted no-underline max-[1080px]:hidden" data-hero-reveal href="#why">
         <span>Kenapa ini penting</span>
