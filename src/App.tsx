@@ -5,7 +5,6 @@ import { BriefPage } from "@/pages/brief-page";
 import { FaqPage } from "@/pages/faq-page";
 import { HomePage } from "@/pages/home-page";
 import { NotFoundPage } from "@/pages/not-found-page";
-import { ProductsPage } from "@/pages/products-page";
 import { ServicesPage } from "@/pages/services-page";
 import { WorkPage } from "@/pages/work-page";
 
@@ -14,7 +13,6 @@ export default function App() {
     <Routes>
       <Route element={<RootLayout />}>
         <Route index element={<HomePage />} />
-        <Route path="products" element={<ProductsPage />} />
         <Route path="services" element={<ServicesPage />} />
         <Route path="work" element={<WorkPage />} />
         <Route path="about" element={<AboutPage />} />

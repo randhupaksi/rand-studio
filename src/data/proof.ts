@@ -2,14 +2,9 @@ import type { ProofPoint } from "@/types/content";
 
 export const proofPoints: ProofPoint[] = [
   {
-    label: "Product system yang nyata",
-    value: "RandFolio",
-    copy: "Fondasi portfolio lengkap dengan beberapa persona, responsive behavior, dan brief flow yang terarah.",
-  },
-  {
-    label: "Proses yang terlihat",
+    label: "Alur kerja yang jelas",
     value: "Dari brief sampai rilis",
-    copy: "Setiap engagement punya scope, jejak keputusan, titik review, dan alur delivery yang jelas.",
+    copy: "Setiap project dimulai dengan scope yang disepakati, dilanjutkan dengan review, lalu handoff sesuai kebutuhan.",
   },
   {
     label: "Ownership independen",

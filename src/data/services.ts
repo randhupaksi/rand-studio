@@ -67,7 +67,7 @@ export const services: ServiceOffering[] = [
   },
   {
     number: "05",
-    title: "Setup RandFolio atau template",
+    title: "Setup website berbasis template",
     summary:
       "Website portfolio dari fondasi yang sudah tersedia, lalu dipersonalisasi mengikuti cerita dan karya pilihanmu.",
     bestFor:

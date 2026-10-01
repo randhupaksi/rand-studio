@@ -7,11 +7,6 @@ export const faqs: FaqItem[] = [
       "Tidak. Catatan kasar, referensi, link project, atau gambaran tugas sudah cukup untuk memulai percakapan. Detail kebutuhan, material, dan scope akan diperjelas sebelum kerja dimulai.",
   },
   {
-    question: "Apakah RandFolio hanya template yang bisa di-download?",
-    answer:
-      "RandFolio adalah fondasi website yang sudah teruji. Kamu bisa memilih guided setup, customization, atau handover yang lebih lengkap. Yang kamu dapat bukan sekadar folder source code, tetapi hasil jadi beserta arahan di baliknya.",
-  },
-  {
     question: "Apa bedanya custom website dan setup template?",
     answer:
       "Setup template dimulai dari sistem content dan interface yang sudah tersedia. Custom website dimulai dari tujuan spesifikmu dan bisa mengubah information architecture, arah visual, serta interaction model dengan lebih mendalam.",

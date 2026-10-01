@@ -32,17 +32,6 @@ export interface ProofPoint {
   copy: string;
 }
 
-export interface PersonaDirection {
-  initials: string;
-  title: string;
-  copy: string;
-}
-
-export interface LicenseOption {
-  title: string;
-  copy: string;
-}
-
 export interface StudioPrinciple {
   title: string;
   copy: string;

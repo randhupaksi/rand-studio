@@ -24,10 +24,6 @@
 .work-page-hero { min-height: 54svh; padding-top: clamp(3rem, 4vw, 4rem); padding-bottom: clamp(4rem, 5vw, 5rem); grid-template-columns: minmax(0, 1.1fr) minmax(320px, .62fr); align-items: center; gap: clamp(3rem, 8vw, 8rem); }
 .work-page-hero > div:first-child { align-self: start; }
 .work-page-hero .page-hero-copy { padding-left: clamp(1.5rem, 3vw, 3rem); border-left: 1px solid var(--line); }
-.work-proof-card { margin-top: 2rem; padding-top: 1.25rem; border-top: 1px solid var(--line); }
-.work-proof-card strong { display: block; margin-top: .8rem; font-size: clamp(1.8rem, 3vw, 2.8rem); letter-spacing: -.045em; }
-.work-proof-card p { margin: .5rem 0 0; color: var(--muted); font-size: .9rem; }
-.work-proof-card .button { min-height: 2.8rem; padding: .7rem 1rem; font-size: .86rem; }
 .about-page-hero { min-height: auto; padding-top: clamp(2.5rem, 4vw, 4rem); padding-bottom: clamp(4rem, 6vw, 6rem); grid-template-columns: 1fr; align-items: start; gap: clamp(2rem, 3.5vw, 3.5rem); }
 .about-page-hero > div:first-child { max-width: 80rem; }
 .about-page-hero h1 { max-width: 13ch; font-size: clamp(3.5rem, 8vw, 8rem); line-height: .9; }
@@ -49,7 +45,7 @@
 .faq-topic-index > span { color: var(--white); font-size: .92rem; }
 .faq-topic-index b { display: inline-block; width: 2rem; color: var(--violet-bright); font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .72rem; }
 .faq-page-hero .page-hero-actions { margin-top: 2.25rem; }
-.work-primary, .faq-section { scroll-margin-top: 7rem; }
+.faq-section { scroll-margin-top: 7rem; }
 .services-page-hero { min-height: auto; padding-top: clamp(2.75rem, 4vw, 4.5rem); padding-bottom: clamp(4rem, 7vw, 7rem); grid-template-columns: 1fr; align-items: center; text-align: center; }
 .services-page-hero > div:first-child { max-width: 62rem; margin-inline: auto; }
 .services-page-hero h1 { max-width: 14ch; margin-inline: auto; font-size: clamp(3.2rem, 6vw, 6rem); line-height: .92; }
@@ -77,7 +73,7 @@
   .about-page-hero .page-hero-copy, .about-studio-profile { grid-template-columns: 1fr; gap: 1.5rem; }
   .about-studio-profile__byline { grid-row: auto; }
   .about-studio-route { grid-column: auto; }
-  .work-primary, .faq-section { scroll-margin-top: 1.5rem; }
+  .faq-section { scroll-margin-top: 1.5rem; }
   .services-page-hero .page-hero-actions { justify-content: stretch; }
   .services-page-hero .page-hero-actions__row { width: min(100%, 25rem); margin-inline: auto; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .55rem; }
   .services-page-hero .page-hero-actions__row .button { width: 100%; min-width: 0; padding-inline: .65rem; font-size: .78rem; white-space: nowrap; }

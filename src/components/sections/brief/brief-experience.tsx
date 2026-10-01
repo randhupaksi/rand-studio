@@ -158,7 +158,7 @@ export function BriefExperience() {
               <option>UI/UX design di Figma</option>
               <option>Desain visual digital</option>
               <option>Bimbingan tugas atau project web</option>
-              <option>Setup RandFolio atau template</option>
+              <option>Setup website berbasis template</option>
               <option>Strategi website</option>
               <option>Handover source code</option>
               <option>Maintenance website</option>

@@ -24,7 +24,7 @@ export function ServicesPage() {
         actions={
           <div className="page-hero-actions__row flex flex-wrap gap-[.8rem] max-[760px]:mx-auto max-[760px]:grid max-[760px]:w-[min(100%,25rem)] max-[760px]:gap-[.55rem] max-[760px]:[&_.button]:min-w-0 max-[760px]:[&_.button]:w-full max-[760px]:[&_.button]:px-[.65rem] max-[760px]:[&_.button]:text-[.78rem] max-[760px]:[&_.button]:whitespace-nowrap">
             <ButtonLink to="/brief">Mulai project</ButtonLink>
-            <ButtonLink to="/products" tone="outline">Jelajahi RandFolio</ButtonLink>
+            <ButtonLink to="/work" tone="outline">Lihat pendekatan kami</ButtonLink>
           </div>
         }
         aside={
@@ -74,23 +74,24 @@ export function ServicesPage() {
           </article>
         ))}
       </section>
-      <section className="scope-note section-pad violet-section">
+      <section className="scope-note section-pad violet-section grid grid-cols-[minmax(0,1.2fr)_minmax(300px,.6fr)] items-end gap-[clamp(2.5rem,8vw,8rem)] py-[clamp(4rem,6vw,6rem)] max-[760px]:grid-cols-1 max-[760px]:items-start max-[760px]:gap-8">
         <SectionIntro
           eyebrow="Jelas sebelum berkomitmen"
           invert
           title={
             <>
-              Mulai dari rekomendasi
-              <br />
-              {" "}
-              <em>lanjut ke proposal</em>
+              Mulai dari <em>brief</em>
             </>
           }
-          copy="Harga mengikuti scope yang sebenarnya, bukan janji yang samar. Brief-mu membantu menemukan bentuk kerja sama paling tepat dan efisien."
         />
-        <ButtonLink to="/brief" tone="paper" reveal>
-          Ceritakan project-mu
-        </ButtonLink>
+        <div className="grid max-w-[32rem] gap-6" data-reveal>
+          <p className="m-0 text-[1.05rem] leading-[1.65] text-[#e1d5f7]">
+            Ceritakan kebutuhanmu lewat brief singkat. Kami akan meninjau scope dan kisaran biaya sebelum kamu memutuskan - mengisi brief belum berarti berkomitmen.
+          </p>
+          <ButtonLink to="/brief" tone="paper" className="w-fit">
+            Ceritakan project-mu
+          </ButtonLink>
+        </div>
       </section>
     </>
   );

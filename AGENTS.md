@@ -1,4 +1,4 @@
-# RandStudio — Project Instructions
+# RandStudio - Project Instructions
 
 ## Operating context
 
@@ -10,7 +10,7 @@ Treat source code as authoritative when prose docs disagree. Make the smallest c
 
 ## Product identity and business context
 
-RandStudio is Randhu Paksi Membumi's independent digital product studio. Its focus is helping people turn meaningful work into a clear, considered website—not simply delivering code or decorating a generic template. The studio connects audience and content strategy, editorial interface design, responsive behavior, purposeful interaction, implementation, and a useful handoff.
+RandStudio is Randhu Paksi Membumi's independent digital product studio. Its focus is helping people turn meaningful work into a clear, considered website - not simply delivering code or decorating a generic template. The studio connects audience and content strategy, editorial interface design, responsive behavior, purposeful interaction, implementation, and a useful handoff.
 
 The public positioning is **personal websites with direction**: an independent studio for personal websites, portfolios, and focused landing pages. The tone is clear, direct, thoughtful, and specific. RandStudio is intentionally small and founder-led; do not describe it as a large agency, SaaS platform, or team unless the user verifies a change.
 
@@ -21,36 +21,33 @@ Current audiences/product directions include freelancers, fresh graduates, and c
 - Scope without ambiguity.
 - Proof without invention.
 
-Do not invent clients, testimonials, case studies, metrics, conversion improvements, guarantees, prices, delivery dates, awards, credentials, or capabilities. RandFolio is the visible flagship product and product proof; do not represent it as a third-party client project. Publish client work or outcomes only with verified facts and permission. Pricing follows the real scope. Describe hosting/domain fees, revision boundaries, support, source access, and ownership explicitly; never imply these are included by default.
+Do not invent clients, testimonials, case studies, metrics, conversion improvements, guarantees, prices, delivery dates, awards, credentials, or capabilities. Publish client work or outcomes only with verified facts and permission. Pricing follows the real scope. Describe hosting/domain fees, revision boundaries, support, source access, and ownership explicitly; never imply these are included by default.
 
 ## Business offers and product boundaries
 
 The current offers in `src/data/services.ts` are:
 
-1. **Template setup** — content direction, personalization, responsive quality check, and launch handoff.
-2. **Custom website** — discovery/direction, custom interface design, frontend development, and launch support.
-3. **Website strategy** — positioning review, audience/goal mapping, content hierarchy, and a recommended next step.
-4. **Source handover** — clean source, setup notes, deployment guidance, and explicit ownership terms.
-5. **Maintenance** — content updates, interface refinements, technical checks, and an agreed support window.
+1. **Template setup** - content direction, personalization, responsive quality check, and launch handoff.
+2. **Custom website** - discovery/direction, custom interface design, frontend development, and launch support.
+3. **Website strategy** - positioning review, audience/goal mapping, content hierarchy, and a recommended next step.
+4. **Source handover** - clean source, setup notes, deployment guidance, and explicit ownership terms.
+5. **Maintenance** - content updates, interface refinements, technical checks, and an agreed support window.
 
-RandFolio is presented as a flexible portfolio foundation, not just a downloadable theme. `src/data/products.ts` currently describes three audience directions (freelancer, fresh graduate, creative professional) and three ways of working with it (guided setup, custom direction, source handover). These options describe the current site's product framing; do not expand them into unverified package inclusions, prices, license/legal claims, or delivery promises.
-
-The current proof points in `src/data/proof.ts` are the RandFolio product system, a visible brief-to-release process, and independent ownership by the founder. `src/data/process.ts` describes four phases: find the signal, shape the story, build with character, refine and release. Keep proof distinguishable from aspirations and planned work.
+The current proof points in `src/data/proof.ts` describe the visible brief-to-release process and independent ownership by the founder. `src/data/process.ts` describes four phases: find the signal, shape the story, build with character, refine and release. Keep proof distinguishable from aspirations and planned work.
 
 ## Routes and intended journeys
 
 Routes are composed in `src/App.tsx` beneath the shared `RootLayout`:
 
-- `/` — home narrative: hero, problem framing, services, RandFolio feature, process, proof, founder, closing CTA.
-- `/services` — service scope, fit, included work, and scope-first CTA.
-- `/products` — RandFolio foundation, personas, external/internal product link, and setup/customization/handover choices. The `#randfolio` anchor is a supported destination.
-- `/work` — honest product proof and visible process. Client-work space is intentionally reserved for verified future work.
-- `/about` — studio premise, working principles, founder context, and CTA.
-- `/faq` — answers about content readiness, RandFolio, custom vs template work, pricing, hosting, ownership, and outcome guarantees.
-- `/brief` — project fit-check/brief preparation flow; this is not a commitment or backend submission.
-- `*` — not-found page with a return-home action.
+- `/` - home narrative: hero, problem framing, services, website approach, process, proof, founder, closing CTA.
+- `/services` - service scope, fit, included work, and scope-first CTA.
+- `/work` - honest product proof and visible process. Client-work space is intentionally reserved for verified future work.
+- `/about` - studio premise, working principles, founder context, and CTA.
+- `/faq` - answers about content readiness, custom vs template work, pricing, hosting, ownership, and outcome guarantees.
+- `/brief` - project fit-check/brief preparation flow; this is not a commitment or backend submission.
+- `*` - not-found page with a return-home action.
 
-The shared header links to Services, RandFolio, Work, About, and FAQ; the prominent CTA and footer lead to `/brief`. Keep route definitions, navigation data, CTA destinations, and page content synchronized. Check both desktop and mobile navigation when editing shared layout.
+The shared header links to Services, Work, About, and FAQ; the prominent CTA and footer lead to `/brief`. Keep route definitions, navigation data, CTA destinations, and page content synchronized. Check both desktop and mobile navigation when editing shared layout.
 
 ## Project brief: current behavior and privacy contract
 
@@ -64,21 +61,21 @@ Preserve these guarantees unless the user explicitly asks to change the product:
 - The brief is a fit check, not an order, binding quote, or commitment. Keep copy aligned with that boundary.
 - A user's form answers may contain personal data; do not log, expose, or copy them into source files or tool output.
 
-`VITE_CONTACT_EMAIL` enables the email-draft action. `VITE_RANDFOLIO_URL` overrides the RandFolio link; otherwise it points to `/products#randfolio`. These are public Vite client values, not secrets. Do not add secret credentials to any `VITE_` variable.
+`VITE_CONTACT_EMAIL` enables the email-draft action. This is a public Vite client value, not a secret. Do not add secret credentials to any `VITE_` variable.
 
 ## Architecture and source-of-truth map
 
-- `src/main.tsx` — React Strict Mode, BrowserRouter, and global stylesheet entry.
-- `src/App.tsx` — route declarations and shared layout boundary.
-- `src/pages/` — route-level composition; pages should compose sections rather than absorb unrelated shared behavior.
-- `src/components/layout/` — shared header/mobile menu, footer, and root route shell.
-- `src/components/sections/home/` — home narrative sections; `src/components/sections/brief/` — brief flow.
-- `src/components/ui/` — brand mark, buttons/links, page hero, section intro, product preview.
-- `src/components/common/` — shared motion scope and scroll-to-top behavior.
-- `src/data/` — navigation, offers, product directions, proof, process, principles, FAQs, and site metadata/contact configuration.
-- `src/types/content.ts` — shared data contracts; keep actual data and types aligned.
-- `src/hooks/` — page title, GSAP reveal, and Lenis scrolling lifecycle.
-- `src/lib/utils.ts` — small utilities; inspect before creating duplicates.
+- `src/main.tsx` - React Strict Mode, BrowserRouter, and global stylesheet entry.
+- `src/App.tsx` - route declarations and shared layout boundary.
+- `src/pages/` - route-level composition; pages should compose sections rather than absorb unrelated shared behavior.
+- `src/components/layout/` - shared header/mobile menu, footer, and root route shell.
+- `src/components/sections/home/` - home narrative sections; `src/components/sections/brief/` - brief flow.
+- `src/components/ui/` - brand mark, buttons/links, page hero, section intro, and generic website preview.
+- `src/components/common/` - shared motion scope and scroll-to-top behavior.
+- `src/data/` - navigation, offers, product directions, proof, process, principles, FAQs, and site metadata/contact configuration.
+- `src/types/content.ts` - shared data contracts; keep actual data and types aligned.
+- `src/hooks/` - page title, GSAP reveal, and Lenis scrolling lifecycle.
+- `src/lib/utils.ts` - small utilities; inspect before creating duplicates.
 - `src/globals.css` imports Tailwind CSS 4, `tw-animate-css`, `src/styles/design-system.css`, then `src/index.css`.
 - `src/styles/design-system.css` maps existing CSS variables to Tailwind theme names. `src/index.css` currently owns most foundational tokens, layout, component styles, breakpoints, and reduced-motion rules. Inspect both before styling work; neither should be assumed to contain the whole visual system alone.
 - `public/` contains public static assets (favicon/icons); `src/assets/hero.png` is a key local visual asset.
@@ -87,7 +84,7 @@ Content is partly centralized in `src/data/` and partly written directly in page
 
 ## Visual direction and design language
 
-The visual identity is an editorial, founder-led studio with a warm paper/ink base and confident, controlled accents. It combines expressive typography and asymmetrical composition with clear information hierarchy, accessible controls, and deliberate whitespace. It should feel personal, crafted, and commercially clear—not like a generic SaaS landing page or an undifferentiated agency template.
+The visual identity is an editorial, founder-led studio with a warm paper/ink base and confident, controlled accents. It combines expressive typography and asymmetrical composition with clear information hierarchy, accessible controls, and deliberate whitespace. It should feel personal, crafted, and commercially clear - not like a generic SaaS landing page or an undifferentiated agency template.
 
 Current CSS variables in `src/index.css` include ink `#0f0a12`, plum `#160d20`, deeper plum `#23122f`, violet `#7d49e8`, bright violet `#a87aff`, paper `#f2eee5`, bright paper `#fbf8f1`, lime `#d2ff35`, coral `#ff6d58`, pink `#ff76bd`, blue `#70cdf7`, white `#fbf8ff`, and muted text tones. Use the established variables/semantic theme mappings where appropriate; confirm the source before relying on a token. Do not create a parallel palette or replace semantic colors casually.
 
@@ -117,7 +114,7 @@ Visual principles:
 
 Responsive rules live in `src/index.css`, currently with principal breakpoints at 1080px and 760px. Treat responsive layout as intentional recomposition, not just shrinking desktop geometry.
 
-- Desktop hero is a two-column text/product-preview composition; tablet/mobile stacks it and adjusts decorative preview elements.
+- The home hero pairs copy and project/services actions with a generic personal-website preview; preserve that composition across desktop and mobile without presenting it as client work.
 - At tablet width navigation becomes an overlay, selected multi-column sections collapse, and page heroes stack.
 - At mobile width body text, section padding, grids, service details, brief fields, footer, and navigation are recomposed. Retain the established ordering and keep key CTAs visible and usable.
 - Check for overflow from large display type, rotated product previews, floating notes, sticky rails, long content, and form controls. Do not solve overflow by hiding meaningful content.

@@ -24,7 +24,7 @@ export function FaqPage() {
             <p className="font-mono text-[.68rem] leading-none tracking-[.12em] uppercase">Di halaman ini</p>
             <span><b>01</b> Layanan &amp; kecocokan</span>
             <span><b>02</b> Biaya &amp; kepemilikan</span>
-            <span><b>03</b> RandFolio &amp; teknis</span>
+            <span><b>03</b> Teknis &amp; proses</span>
           </div>
         }
         actions={

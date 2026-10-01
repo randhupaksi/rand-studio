@@ -1,6 +1,6 @@
 # RandStudio
 
-RandStudio is the public website for Randhu's independent digital product studio. It presents website services, the RandFolio product foundation, studio principles, selected proof, FAQs, and a project brief experience.
+RandStudio is the public website for Randhu's independent digital studio. It presents website and design services, the studio's working principles, selected process proof, FAQs, and a project brief experience.
 
 The business is positioned around clear website direction and delivery, not just implementation. Current service offers are template setup, custom websites, website strategy, source handover, and maintenance. The site intentionally avoids invented client results, guarantees, and pricing.
 
@@ -8,10 +8,9 @@ The business is positioned around clear website direction and delivery, not just
 
 | Route | Purpose |
 | --- | --- |
-| `/` | Studio positioning, services, process, RandFolio, proof, founder, and project CTA |
+| `/` | Studio positioning, services, process, proof, founder, and project CTA |
 | `/services` | Service offers, fit, and included work |
-| `/products` | RandFolio, supported personas, and setup/handover options |
-| `/work` | RandFolio product proof and the studio's visible process |
+| `/work` | Publicly shareable client work when available, with an honest note when none is published |
 | `/about` | Studio principles and founder context |
 | `/faq` | Common scope, ownership, pricing, and hosting questions |
 | `/brief` | Prepare a project brief locally, then copy it or open an email draft |
@@ -21,11 +20,10 @@ The business is positioned around clear website direction and delivery, not just
 
 The project brief is client-side only. Answers stay in page state while the page is open. Submitting prepares a readable summary; it does not send data to a server. The visitor can copy the summary or, when `VITE_CONTACT_EMAIL` is set, open a prefilled email in their own mail application. Nothing is sent automatically.
 
-Set `VITE_CONTACT_EMAIL` to enable the email action. Set `VITE_RANDFOLIO_URL` to override the product link; without it, the site links to `/products#randfolio`.
+Set `VITE_CONTACT_EMAIL` to enable the email action.
 
 ```env
 VITE_CONTACT_EMAIL=hello@example.com
-VITE_RANDFOLIO_URL=https://example.com/randfolio
 ```
 
 Do not put secrets or private credentials in Vite environment variables: values prefixed with `VITE_` are bundled for the browser.

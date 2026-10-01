@@ -16,9 +16,9 @@ export function ProofSection() {
             <em>Pahami cara kerjanya</em>
           </>
         }
-        copy="Tidak ada client fiktif atau hasil yang dibesar-besarkan. Kita mulai dari hal yang benar-benar bisa dilihat, dijelajahi, dan dibicarakan."
+        copy="Kami tidak mengada-adakan hasil. Yang bisa kamu nilai adalah cara kerja, ruang lingkup, dan siapa yang menangani project-mu."
       />
-      <div className="proof-grid mt-20 mb-12 grid grid-cols-3 gap-4 max-[760px]:grid-cols-1">
+      <div className="proof-grid mt-20 mb-12 grid grid-cols-2 gap-4 max-[760px]:grid-cols-1">
         {proofPoints.map((point) => (
           <article className="flex min-h-[260px] flex-col rounded-[1.2rem] border border-[var(--paper-line)] p-[1.8rem] max-[760px]:min-h-[230px]" key={point.label} data-reveal>
             <span className="font-mono text-[.7rem] leading-[1.2] uppercase">{point.label}</span>
