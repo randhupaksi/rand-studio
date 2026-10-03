@@ -26,7 +26,7 @@ export function ServicesSection() {
       <div className="service-rows mt-20 mb-12 border-t border-[var(--line)]">
         {featuredServices.map((service) => (
           <Link
-            to="/services"
+            to={`/services/${service.slug}`}
             className={`service-row accent-${service.accent} grid grid-cols-[70px_.7fr_1fr_auto] items-center gap-6 border-b border-[var(--line)] py-[2.2rem] text-studio-white no-underline transition-[padding,color] duration-300 hover:px-[1.2rem] max-[760px]:grid-cols-[45px_1fr_auto] ${service.accent === "lime" ? "hover:text-lime" : service.accent === "violet" ? "hover:text-violet-bright" : "hover:text-blue"}`}
             key={service.title}
             data-reveal

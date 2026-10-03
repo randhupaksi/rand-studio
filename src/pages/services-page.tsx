@@ -58,6 +58,9 @@ export function ServicesPage() {
               <span className="font-mono text-[.7rem] leading-none uppercase">{service.number}</span>
               <h2 className={`my-[1.2rem] text-[clamp(2.8rem,5vw,5rem)] leading-[.9] tracking-[-.065em] ${service.accent === "lime" ? "text-[#5b7700]" : service.accent === "violet" ? "text-[#6636c9]" : service.accent === "blue" ? "text-[#2178a5]" : service.accent === "coral" ? "text-[#ca4434]" : "text-[#bd3d7c]"}`}>{service.title}</h2>
               <p className="text-paper-muted">{service.summary}</p>
+              <ButtonLink to={`/services/${service.slug}`} tone="outline" className="service-detail__link mt-7">
+                Lihat detail layanan
+              </ButtonLink>
             </div>
             <div className="service-fit pt-8 max-[760px]:pt-4">
               <span className="font-mono text-[.7rem] leading-none uppercase">Cocok untuk</span>

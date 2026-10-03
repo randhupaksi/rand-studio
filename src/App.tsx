@@ -6,6 +6,7 @@ import { FaqPage } from "@/pages/faq-page";
 import { HomePage } from "@/pages/home-page";
 import { NotFoundPage } from "@/pages/not-found-page";
 import { ServicesPage } from "@/pages/services-page";
+import { ServiceDetailPage } from "@/pages/service-detail-page";
 import { ProfilePage } from "@/pages/profile-page";
 
 export default function App() {
@@ -14,6 +15,7 @@ export default function App() {
       <Route element={<RootLayout />}>
         <Route index element={<HomePage />} />
         <Route path="services" element={<ServicesPage />} />
+        <Route path="services/:serviceSlug" element={<ServiceDetailPage />} />
         <Route path="profile" element={<ProfilePage />} />
         <Route path="work" element={<Navigate replace to="/profile" />} />
         <Route path="about" element={<AboutPage />} />

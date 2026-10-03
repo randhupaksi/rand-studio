@@ -7,10 +7,18 @@ export interface NavigationItem {
 
 export interface ServiceOffering {
   number: string;
+  slug: string;
   title: string;
   summary: string;
+  detailIntro: string;
   bestFor: string;
   includes: string[];
+  process: Array<{
+    title: string;
+    copy: string;
+  }>;
+  preparation: string[];
+  scopeNote: string;
   accent: ServiceAccent;
   featured?: boolean;
 }

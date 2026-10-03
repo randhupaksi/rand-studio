@@ -144,13 +144,17 @@ export function MobileBottomNavigation() {
 
         <div className="mobile-bottom-navigation__links">
           {primaryNavigation.map(({ label, href, icon: Icon }) => (
-            <NavLink key={href} end={href === "/"} to={href} className={({ isActive }) => cn("mobile-bottom-navigation__link", isActive && "is-active")}>
-              {({ isActive }) => (
+            <NavLink key={href} end={href === "/"} to={href} className={({ isActive }) => cn("mobile-bottom-navigation__link", (isActive || (href !== "/" && pathname.startsWith(`${href}/`))) && "is-active")}>
+              {({ isActive }) => {
+                const isSectionActive = isActive || (href !== "/" && pathname.startsWith(`${href}/`));
+
+                return (
                 <>
                   <Icon aria-hidden="true" size={20} strokeWidth={2.05} />
-                  <span className={isActive ? "is-active-label" : undefined}>{label}</span>
+                  <span className={isSectionActive ? "is-active-label" : undefined}>{label}</span>
                 </>
-              )}
+              );
+              }}
             </NavLink>
           ))}
         </div>
