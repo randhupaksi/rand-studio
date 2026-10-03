@@ -1,0 +1,13 @@
+version: 2
+updates:
+  # Maintain pinned CI actions through reviewable PRs, never auto-merge.
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    open-pull-requests-limit: 2
+    groups:
+      ci-actions:
+        patterns: ["*"]
+    commit-message:
+      prefix: chore(ci)
