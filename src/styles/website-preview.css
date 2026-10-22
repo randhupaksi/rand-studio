@@ -1,22 +1,115 @@
-.website-preview { position: relative; color: var(--ink); background: #ebe4d7; border: 1px solid #cfc5b6; border-radius: 1.6rem; box-shadow: 0 28px 70px rgb(0 0 0 / 30%); overflow: visible; transform: rotate(1.5deg); }
-.website-preview__browser-bar { height: 3.5rem; padding: 0 1.2rem; display: flex; align-items: center; gap: .4rem; border-bottom: 1px solid #d3c9b9; }
-.website-preview__browser-bar i { width: .65rem; height: .65rem; border-radius: 50%; background: #aea698; }
-.website-preview__browser-bar span { margin: auto; font: .65rem/1 ui-monospace, monospace; color: #766b66; }
-.website-preview__nav { padding: 1.2rem 2.2rem; display: flex; justify-content: space-between; font-size: .67rem; }
-.website-preview__nav span { color: #796d69; }
-.website-preview__body { padding: 1.8rem clamp(2rem, 5vw, 4.5rem) 2.2rem; }
-.website-preview__body > p, .website-preview__card span { font: .65rem/1.2 ui-monospace, monospace; letter-spacing: .12em; }
-.website-preview__title { max-width: 570px; margin: 1rem 0 2.8rem; font-size: clamp(2.2rem, 4.5vw, 4.8rem); font-weight: 700; line-height: .96; letter-spacing: -.045em; }
-.website-preview__card { display: grid; gap: 1rem; padding: 1.6rem; background: var(--coral); border-radius: 1.2rem; }
-.website-preview__card strong { font-size: clamp(1.2rem, 2.5vw, 2.3rem); letter-spacing: -.045em; }
-.website-preview__note { position: absolute; right: -1.6rem; bottom: -1.6rem; display: flex; align-items: center; gap: .6rem; padding: 1rem 1.2rem; background: var(--paper-2); border: 1px solid var(--ink); font-size: .72rem; }
-.website-preview__note span { width: .5rem; height: .5rem; border-radius: 50%; background: var(--coral); }
+.website-preview {
+  position: relative;
+  color: var(--ink);
+  background: #ebe4d7;
+  border: 1px solid #cfc5b6;
+  border-radius: 1.6rem;
+  box-shadow: 0 28px 70px rgb(0 0 0 / 30%);
+  overflow: visible;
+  transform: rotate(1.5deg);
+}
+.website-preview__browser-bar {
+  height: 3.5rem;
+  padding: 0 1.2rem;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  border-bottom: 1px solid #d3c9b9;
+}
+.website-preview__browser-bar i {
+  width: 0.65rem;
+  height: 0.65rem;
+  border-radius: 50%;
+  background: #aea698;
+}
+.website-preview__browser-bar span {
+  margin: auto;
+  font:
+    0.65rem/1 ui-monospace,
+    monospace;
+  color: #766b66;
+}
+.website-preview__nav {
+  padding: 1.2rem 2.2rem;
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.67rem;
+}
+.website-preview__nav span {
+  color: #796d69;
+}
+.website-preview__body {
+  padding: 1.8rem clamp(2rem, 5vw, 4.5rem) 2.2rem;
+}
+.website-preview__body > p,
+.website-preview__card span {
+  font:
+    0.65rem/1.2 ui-monospace,
+    monospace;
+  letter-spacing: 0.12em;
+}
+.website-preview__title {
+  max-width: 570px;
+  margin: 1rem 0 2.8rem;
+  font-size: clamp(2.2rem, 4.5vw, 4.8rem);
+  font-weight: 700;
+  line-height: 0.96;
+  letter-spacing: -0.045em;
+}
+.website-preview__card {
+  display: grid;
+  gap: 1rem;
+  padding: 1.6rem;
+  background: var(--coral);
+  border-radius: 1.2rem;
+}
+.website-preview__card strong {
+  font-size: clamp(1.2rem, 2.5vw, 2.3rem);
+  letter-spacing: -0.045em;
+}
+.website-preview__note {
+  position: absolute;
+  right: -1.6rem;
+  bottom: -1.6rem;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 1rem 1.2rem;
+  background: var(--paper-2);
+  border: 1px solid var(--ink);
+  font-size: 0.72rem;
+}
+.website-preview__note span {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background: var(--coral);
+}
 @media (max-width: 760px) {
-  .website-preview__browser-bar { height: 2.7rem; padding: 0 .8rem; }
-  .website-preview__browser-bar i { width: .5rem; height: .5rem; }
-  .website-preview__nav { padding: 1.2rem; }
-  .website-preview__body { padding: 3rem 1.2rem 1.2rem; }
-  .website-preview__title { font-size: 2.5rem; margin-bottom: 2rem; }
-  .website-preview__card { padding: 1.2rem; }
-  .website-preview__note { position: static; width: calc(100% - 2rem); margin: 1rem; }
+  .website-preview__browser-bar {
+    height: 2.7rem;
+    padding: 0 0.8rem;
+  }
+  .website-preview__browser-bar i {
+    width: 0.5rem;
+    height: 0.5rem;
+  }
+  .website-preview__nav {
+    padding: 1.2rem;
+  }
+  .website-preview__body {
+    padding: 3rem 1.2rem 1.2rem;
+  }
+  .website-preview__title {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+  }
+  .website-preview__card {
+    padding: 1.2rem;
+  }
+  .website-preview__note {
+    position: static;
+    width: calc(100% - 2rem);
+    margin: 1rem;
+  }
 }

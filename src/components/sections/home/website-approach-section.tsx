@@ -1,12 +1,12 @@
-import { ButtonLink } from "@/components/ui/button-link";
-import { SectionIntro } from "@/components/ui/section-intro";
-import { WebsitePreview } from "@/components/ui/website-preview";
+import { ButtonLink } from '@/components/ui/button-link'
+import { SectionIntro } from '@/components/ui/section-intro'
+import { WebsitePreview } from '@/components/ui/website-preview'
 
 const approachPoints = [
-  "Struktur cerita yang mudah diikuti",
-  "Desain editorial yang responsif",
-  "Personalisasi dan handoff yang jelas",
-];
+  'Struktur cerita yang mudah diikuti',
+  'Desain editorial yang responsif',
+  'Personalisasi dan handoff yang jelas',
+]
 
 export function WebsiteApproachSection() {
   return (
@@ -18,16 +18,17 @@ export function WebsiteApproachSection() {
           title={
             <>
               Website
-              <br />
-              {" "}
-              <em>terarah</em>
+              <br /> <em>terarah</em>
             </>
           }
           copy="Strategi konten, desain editorial, dan implementasi responsif disatukan agar karyamu mudah dipahami - bukan sekadar tampil online."
         />
         <div className="mt-12 mb-12 border-t border-[var(--paper-line)]" data-reveal>
           {approachPoints.map((point, index) => (
-            <p className="m-0 flex gap-[1.2rem] border-b border-[var(--paper-line)] py-4" key={point}>
+            <p
+              className="m-0 flex gap-[1.2rem] border-b border-[var(--paper-line)] py-4"
+              key={point}
+            >
               <span className="font-mono text-[.7rem] leading-[1.8]">0{index + 1}</span>
               {point}
             </p>
@@ -41,5 +42,5 @@ export function WebsiteApproachSection() {
         <WebsitePreview />
       </div>
     </section>
-  );
+  )
 }

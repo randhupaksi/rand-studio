@@ -1,10 +1,6 @@
 export function WebsitePreview() {
   return (
-    <div
-      className="website-preview"
-      role="img"
-      aria-label="Ilustrasi tampilan website personal"
-    >
+    <div className="website-preview" role="img" aria-label="Ilustrasi tampilan website personal">
       <div className="website-preview__browser-bar">
         <i />
         <i />
@@ -27,5 +23,5 @@ export function WebsitePreview() {
         <span /> Satu sistem yang utuh
       </div>
     </div>
-  );
+  )
 }

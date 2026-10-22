@@ -1,6 +1,6 @@
-import { ArrowDownRight } from "lucide-react";
-import { ButtonLink } from "@/components/ui/button-link";
-import { WebsitePreview } from "@/components/ui/website-preview";
+import { ArrowDownRight } from 'lucide-react'
+import { ButtonLink } from '@/components/ui/button-link'
+import { WebsitePreview } from '@/components/ui/website-preview'
 
 export function HomeHero() {
   return (
@@ -9,30 +9,45 @@ export function HomeHero() {
         <p className="eyebrow mb-[2.2rem] text-lime max-[760px]:mb-6" data-hero-reveal>
           Studio digital independen
         </p>
-        <h1 className="m-0 max-w-[920px] text-[clamp(3.8rem,7.3vw,8.4rem)] leading-[.94] tracking-[-.045em] [&_span]:block [&_em]:block [&_em]:text-violet-bright max-[760px]:text-[clamp(3.1rem,15vw,5rem)] max-[760px]:leading-[.98] max-[760px]:tracking-[-.035em]" data-hero-reveal>
+        <h1
+          className="m-0 max-w-[920px] text-[clamp(3.8rem,7.3vw,8.4rem)] leading-[.94] tracking-[-.045em] [&_span]:block [&_em]:block [&_em]:text-violet-bright max-[760px]:text-[clamp(3.1rem,15vw,5rem)] max-[760px]:leading-[.98] max-[760px]:tracking-[-.035em]"
+          data-hero-reveal
+        >
           <span>Your work</span> <em>Made clear</em>
         </h1>
-        <p className="hero-intro mt-8 mb-0 max-w-[650px] text-[clamp(1rem,1.4vw,1.25rem)] text-muted max-[760px]:mt-6" data-hero-reveal>
-          RandStudio membantu mewujudkan website, desain digital, dan project
-          web - dengan arah yang jelas, hasil yang rapi, dan proses yang mudah
-          dipahami.
+        <p
+          className="hero-intro mt-8 mb-0 max-w-[650px] text-[clamp(1rem,1.4vw,1.25rem)] text-muted max-[760px]:mt-6"
+          data-hero-reveal
+        >
+          RandStudio membantu mewujudkan website, desain digital, dan project web - dengan arah yang
+          jelas, hasil yang rapi, dan proses yang mudah dipahami.
         </p>
-        <div className="hero-actions mt-8 flex flex-wrap gap-[.8rem] max-[760px]:grid max-[760px]:[&_.button]:w-full" data-hero-reveal>
+        <div
+          className="hero-actions mt-8 flex flex-wrap gap-[.8rem] max-[760px]:grid max-[760px]:[&_.button]:w-full"
+          data-hero-reveal
+        >
           <ButtonLink to="/services">Lihat layanan</ButtonLink>
           <a className="button button-outline" href="#why">
             Kenali kebutuhan <ArrowDownRight size={18} />
           </a>
         </div>
       </div>
-      <div className="hero-stage relative min-w-0 rotate-[1.4deg] max-[1080px]:mx-auto max-[1080px]:my-8 max-[1080px]:w-[min(720px,90%)] max-[760px]:mt-8 max-[760px]:w-[96%]" data-hero-reveal>
+      <div
+        className="hero-stage relative min-w-0 rotate-[1.4deg] max-[1080px]:mx-auto max-[1080px]:my-8 max-[1080px]:w-[min(720px,90%)] max-[760px]:mt-8 max-[760px]:w-[96%]"
+        data-hero-reveal
+      >
         <div className="stage-label mx-4 mt-0 mb-4 flex justify-between font-mono text-[.72rem] font-semibold leading-[1.2] tracking-[.14em] text-muted uppercase">
           <span>01</span>
           <span>Produk utama</span>
         </div>
         <WebsitePreview />
-        <div className="hero-orbit absolute top-[32%] -right-4 z-4 rotate-[-2deg] border border-ink bg-lime px-4 py-3 font-sans text-xs font-semibold leading-none text-ink shadow-[6px_6px_0_var(--ink)] max-[760px]:top-1/4 max-[760px]:-right-[.6rem]">Arah yang jelas</div>
-        <div className="hero-orbit absolute bottom-[10%] -left-6 z-4 rotate-[3deg] border border-ink bg-blue px-4 py-3 font-sans text-xs font-semibold leading-none text-ink shadow-[6px_6px_0_var(--ink)] max-[760px]:-left-2">Siap menyesuaikan</div>
+        <div className="hero-orbit absolute top-[32%] -right-4 z-4 rotate-[-2deg] border border-ink bg-lime px-4 py-3 font-sans text-xs font-semibold leading-none text-ink shadow-[6px_6px_0_var(--ink)] max-[760px]:top-1/4 max-[760px]:-right-[.6rem]">
+          Arah yang jelas
+        </div>
+        <div className="hero-orbit absolute bottom-[10%] -left-6 z-4 rotate-[3deg] border border-ink bg-blue px-4 py-3 font-sans text-xs font-semibold leading-none text-ink shadow-[6px_6px_0_var(--ink)] max-[760px]:-left-2">
+          Siap menyesuaikan
+        </div>
       </div>
     </section>
-  );
+  )
 }

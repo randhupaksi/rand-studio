@@ -6,17 +6,17 @@ The business is positioned around clear website direction and delivery, not just
 
 ## Routes
 
-| Route | Purpose |
-| --- | --- |
-| `/` | Studio positioning, services, process, proof, founder, and project CTA |
-| `/services` | Service offers, fit, and included work |
-| `/services/:serviceSlug` | Detail scope, process, preparation, and next step for each service |
-| `/profile` | Randhu Paksi Membumi's profile, direct working approach, and project CTA |
-| `/work` | Legacy route that redirects to `/profile` |
-| `/about` | Studio principles and founder context |
-| `/faq` | Common scope, ownership, pricing, and hosting questions |
-| `/brief` | Prepare a project brief locally, then copy it or open an email draft |
-| `*` | Not-found page |
+| Route                    | Purpose                                                                  |
+| ------------------------ | ------------------------------------------------------------------------ |
+| `/`                      | Studio positioning, services, process, proof, founder, and project CTA   |
+| `/services`              | Service offers, fit, and included work                                   |
+| `/services/:serviceSlug` | Detail scope, process, preparation, and next step for each service       |
+| `/profile`               | Randhu Paksi Membumi's profile, direct working approach, and project CTA |
+| `/work`                  | Legacy route that redirects to `/profile`                                |
+| `/about`                 | Studio principles and founder context                                    |
+| `/faq`                   | Common scope, ownership, pricing, and hosting questions                  |
+| `/brief`                 | Prepare a project brief locally, then copy it or open an email draft     |
+| `*`                      | Not-found page                                                           |
 
 ## Brief flow and contact
 
@@ -96,3 +96,7 @@ Recommended daily flow: work on a branch, run `npm run check`, push the branch, 
 Vercel remains responsible for deployment; this workflow does not deploy, redeploy, or change hosting configuration. A direct push to `main` can start GitHub CI and Vercel independently, so CI alone does not delay or prevent that deployment. Use the required PR check to catch failures before changes reach `main`. For matching runtimes, verify that the Vercel project's Node.js setting is also 24.x; it is not changed by this task.
 
 Passing CI verifies static linting, TypeScript checks, and bundle generation, not visual responsiveness, accessibility, route interactions, or the brief flow in a browser. Keep those manual checks for UI changes. When a run fails, open its failed step in Actions, reproduce with `npm ci` and `npm run check`, and fix the cause rather than disabling the check. Dependency vulnerability auditing is not part of this workflow.
+
+## Code formatting
+
+**npm run format** to format the repository with Prettier. **npm run format:check** checks formatting without changing files and runs as part of the local quality check and CI where configured.

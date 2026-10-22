@@ -1,9 +1,9 @@
-@import "tailwindcss";
-@import "tw-animate-css";
-@import "./styles/design-system.css";
-@import "./styles/base.css" layer(base);
-@import "./styles/navigation.css" layer(components);
-@import "./styles/controls.css" layer(components);
-@import "./styles/website-preview.css" layer(components);
-@import "./styles/sections.css" layer(components);
-@import "./styles/footer.css" layer(components);
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import './styles/design-system.css';
+@import './styles/base.css' layer(base);
+@import './styles/navigation.css' layer(components);
+@import './styles/controls.css' layer(components);
+@import './styles/website-preview.css' layer(components);
+@import './styles/sections.css' layer(components);
+@import './styles/footer.css' layer(components);

@@ -1,69 +1,69 @@
-import { ButtonLink } from "@/components/ui/button-link";
-import randhuPortrait from "@/assets/profile/randhu-paksi-membumi.png";
+import { ButtonLink } from '@/components/ui/button-link'
+import randhuPortrait from '@/assets/profile/randhu-paksi-membumi.png'
 
 const directWork = [
   {
-    label: "01 / Direction",
-    title: "Menyusun yang penting",
-    copy: "Tujuan, audiens, dan cerita utama dirapikan sebelum visual atau kode mengambil perhatian.",
+    label: '01 / Direction',
+    title: 'Menyusun yang penting',
+    copy: 'Tujuan, audiens, dan cerita utama dirapikan sebelum visual atau kode mengambil perhatian.',
   },
   {
-    label: "02 / Interface",
-    title: "Membuatnya mudah dipahami",
-    copy: "Hierarki konten, detail interaksi, dan responsivitas dibentuk agar website terasa jelas saat digunakan.",
+    label: '02 / Interface',
+    title: 'Membuatnya mudah dipahami',
+    copy: 'Hierarki konten, detail interaksi, dan responsivitas dibentuk agar website terasa jelas saat digunakan.',
   },
   {
-    label: "03 / Frontend",
-    title: "Mewujudkan sampai siap pakai",
-    copy: "Desain diterjemahkan menjadi website yang rapi, responsif, dan siap ditinjau atau dikembangkan lebih lanjut.",
+    label: '03 / Frontend',
+    title: 'Mewujudkan sampai siap pakai',
+    copy: 'Desain diterjemahkan menjadi website yang rapi, responsif, dan siap ditinjau atau dikembangkan lebih lanjut.',
   },
-];
+]
 
 const capabilities = [
   {
-    number: "01",
-    title: "Membentuk arah",
-    copy: "UI/UX planning, content hierarchy, dan visual references dipakai untuk menemukan apa yang perlu disampaikan sebelum mulai mendesain.",
+    number: '01',
+    title: 'Membentuk arah',
+    copy: 'UI/UX planning, content hierarchy, dan visual references dipakai untuk menemukan apa yang perlu disampaikan sebelum mulai mendesain.',
   },
   {
-    number: "02",
-    title: "Merancang interface",
-    copy: "Visual hierarchy, responsive behaviour, dan detail interaksi disusun agar website terasa khas sekaligus tetap mudah dipakai.",
+    number: '02',
+    title: 'Merancang interface',
+    copy: 'Visual hierarchy, responsive behaviour, dan detail interaksi disusun agar website terasa khas sekaligus tetap mudah dipakai.',
   },
   {
-    number: "03",
-    title: "Mewujudkan di frontend",
-    copy: "Desain diterjemahkan menjadi interface yang rapi dan siap diteruskan dengan fondasi frontend yang familiar untuk dikelola.",
+    number: '03',
+    title: 'Mewujudkan di frontend',
+    copy: 'Desain diterjemahkan menjadi interface yang rapi dan siap diteruskan dengan fondasi frontend yang familiar untuk dikelola.',
   },
   {
-    number: "04",
-    title: "Menghubungkan product logic",
-    copy: "Untuk kebutuhan product yang lebih dalam, aku juga terbiasa menangani alur aplikasi, validasi form, serta koneksi interface ke data dan API.",
+    number: '04',
+    title: 'Menghubungkan product logic',
+    copy: 'Untuk kebutuhan product yang lebih dalam, aku juga terbiasa menangani alur aplikasi, validasi form, serta koneksi interface ke data dan API.',
   },
-];
+]
 
 const stackGroups = [
   {
-    number: "01",
-    title: "Frontend",
-    items: ["React.js", "Next.js", "TypeScript", "Tailwind CSS", "Vite", "GSAP"],
+    number: '01',
+    title: 'Frontend',
+    items: ['React.js', 'Next.js', 'TypeScript', 'Tailwind CSS', 'Vite', 'GSAP'],
   },
   {
-    number: "02",
-    title: "Interface & design",
-    items: ["Figma", "UI/UX planning", "Visual hierarchy", "Responsive design", "Design systems"],
+    number: '02',
+    title: 'Interface & design',
+    items: ['Figma', 'UI/UX planning', 'Visual hierarchy', 'Responsive design', 'Design systems'],
   },
   {
-    number: "03",
-    title: "Product logic",
-    items: ["Go", "REST APIs", "MySQL", "Forms & validation", "Role-aware flows"],
+    number: '03',
+    title: 'Product logic',
+    items: ['Go', 'REST APIs', 'MySQL', 'Forms & validation', 'Role-aware flows'],
   },
   {
-    number: "04",
-    title: "Collaboration",
-    items: ["Git workflow", "Figma handoff", "Project communication", "Frontend mentoring"],
+    number: '04',
+    title: 'Collaboration',
+    items: ['Git workflow', 'Figma handoff', 'Project communication', 'Frontend mentoring'],
   },
-];
+]
 
 export function ProfilePage() {
   return (
@@ -93,7 +93,8 @@ export function ProfilePage() {
 
         <div className="profile-hero__note" data-hero-reveal>
           <p>
-            RandStudio dijalankan langsung oleh Randhu. Dari brief awal sampai handoff, arah, desain interface, dan implementasi frontend tetap dikerjakan dalam satu alur yang nyambung.
+            RandStudio dijalankan langsung oleh Randhu. Dari brief awal sampai handoff, arah, desain
+            interface, dan implementasi frontend tetap dikerjakan dalam satu alur yang nyambung.
           </p>
           <ButtonLink to="/brief" reveal>
             Mulai percakapan
@@ -112,14 +113,16 @@ export function ProfilePage() {
         </div>
         <div className="profile-practice__copy" data-reveal>
           <p>
-            Aku menggabungkan cara berpikir visual dan implementasi frontend agar keputusan tidak terputus antara konsep, desain, dan hasil akhirnya.
+            Aku menggabungkan cara berpikir visual dan implementasi frontend agar keputusan tidak
+            terputus antara konsep, desain, dan hasil akhirnya.
           </p>
           <p>
-            Pendekatan ini cocok untuk personal website, portfolio, dan project web yang perlu terasa khas tetapi tetap mudah dipakai.
+            Pendekatan ini cocok untuk personal website, portfolio, dan project web yang perlu
+            terasa khas tetapi tetap mudah dipakai.
           </p>
         </div>
         <div className="profile-practice__steps">
-          {directWork.map((step) => (
+          {directWork.map(step => (
             <article key={step.label} data-reveal>
               <span>{step.label}</span>
               <h3>{step.title}</h3>
@@ -158,7 +161,7 @@ export function ProfilePage() {
         </dl>
 
         <div className="profile-capabilities__list">
-          {capabilities.map((capability) => (
+          {capabilities.map(capability => (
             <article key={capability.number} data-reveal>
               <span className="profile-capabilities__number">{capability.number}</span>
               <div>
@@ -179,17 +182,19 @@ export function ProfilePage() {
             <em>ke website</em>
           </h2>
           <p>
-            Pilihan tools selalu mengikuti kebutuhan project. Yang penting bukan teknologinya saja, tetapi bagaimana semuanya dipakai untuk membuat pengalaman yang jelas dan siap digunakan.
+            Pilihan tools selalu mengikuti kebutuhan project. Yang penting bukan teknologinya saja,
+            tetapi bagaimana semuanya dipakai untuk membuat pengalaman yang jelas dan siap
+            digunakan.
           </p>
         </div>
 
         <div className="profile-stack__groups">
-          {stackGroups.map((group) => (
+          {stackGroups.map(group => (
             <article key={group.number} data-reveal>
               <span>{group.number}</span>
               <h3>{group.title}</h3>
               <ul aria-label={`Stack ${group.title}`}>
-                {group.items.map((item) => (
+                {group.items.map(item => (
                   <li key={item}>{item}</li>
                 ))}
               </ul>
@@ -199,7 +204,9 @@ export function ProfilePage() {
       </section>
 
       <section className="profile-closing section-pad coral-section">
-        <p className="eyebrow" data-reveal>05 / Langsung ke orangnya</p>
+        <p className="eyebrow" data-reveal>
+          05 / Langsung ke orangnya
+        </p>
         <div className="profile-closing__content">
           <h2 data-reveal>
             Punya ide yang ingin
@@ -208,7 +215,8 @@ export function ProfilePage() {
           </h2>
           <div data-reveal>
             <p>
-              Kirim konteks singkat tentang project-mu. Kita mulai dari hal yang perlu dipahami, lalu tentukan langkah yang paling masuk akal.
+              Kirim konteks singkat tentang project-mu. Kita mulai dari hal yang perlu dipahami,
+              lalu tentukan langkah yang paling masuk akal.
             </p>
             <ButtonLink to="/brief" tone="paper" reveal>
               Ceritakan project-mu
@@ -217,5 +225,5 @@ export function ProfilePage() {
         </div>
       </section>
     </>
-  );
+  )
 }

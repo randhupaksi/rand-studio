@@ -1,16 +1,77 @@
-.button { min-height: 3.25rem; padding: .85rem 1.25rem; display: inline-flex; align-items: center; justify-content: center; gap: .7rem; width: max-content; border: 1px solid transparent; border-radius: 999px; text-decoration: none; font-weight: 700; cursor: pointer; transition: transform .25s ease, background .25s ease, color .25s ease, border-color .25s ease; }
-.button svg { transition: transform .25s ease; }
-.button:hover { transform: translateY(-3px); }
-.button:hover svg { transform: translateX(4px); }
-.button:active { transform: translateY(0) scale(.98); }
-.button-lime { color: var(--ink); background: var(--lime); }
-.button-lime:hover { background: #e0ff73; }
-.button-outline { color: inherit; border-color: currentColor; background: transparent; }
-.button-outline:hover { color: var(--ink); background: var(--white); border-color: var(--white); }
-.paper-section .button-outline { color: var(--ink); }
-.paper-section .button-outline:hover { color: var(--paper); background: var(--ink); border-color: var(--ink); }
-.button-paper { color: var(--ink); background: var(--paper-2); }
-.text-link { display: inline-flex; gap: .55rem; align-items: center; width: max-content; text-decoration: none; font-weight: 650; }
-.text-link svg { transition: transform .25s ease; }
-.text-link:hover svg { transform: translateX(5px); }
-.on-dark { color: var(--white); }
+.button {
+  min-height: 3.25rem;
+  padding: 0.85rem 1.25rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.7rem;
+  width: max-content;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    transform 0.25s ease,
+    background 0.25s ease,
+    color 0.25s ease,
+    border-color 0.25s ease;
+}
+.button svg {
+  transition: transform 0.25s ease;
+}
+.button:hover {
+  transform: translateY(-3px);
+}
+.button:hover svg {
+  transform: translateX(4px);
+}
+.button:active {
+  transform: translateY(0) scale(0.98);
+}
+.button-lime {
+  color: var(--ink);
+  background: var(--lime);
+}
+.button-lime:hover {
+  background: #e0ff73;
+}
+.button-outline {
+  color: inherit;
+  border-color: currentColor;
+  background: transparent;
+}
+.button-outline:hover {
+  color: var(--ink);
+  background: var(--white);
+  border-color: var(--white);
+}
+.paper-section .button-outline {
+  color: var(--ink);
+}
+.paper-section .button-outline:hover {
+  color: var(--paper);
+  background: var(--ink);
+  border-color: var(--ink);
+}
+.button-paper {
+  color: var(--ink);
+  background: var(--paper-2);
+}
+.text-link {
+  display: inline-flex;
+  gap: 0.55rem;
+  align-items: center;
+  width: max-content;
+  text-decoration: none;
+  font-weight: 650;
+}
+.text-link svg {
+  transition: transform 0.25s ease;
+}
+.text-link:hover svg {
+  transform: translateX(5px);
+}
+.on-dark {
+  color: var(--white);
+}

@@ -1,31 +1,31 @@
-import { ArrowRight, Menu, X } from "lucide-react";
-import { useEffect, useRef, useState } from "react";
-import { Link, NavLink, useLocation } from "react-router-dom";
-import { navigation } from "@/data/navigation";
-import { BrandMark } from "@/components/ui/brand-mark";
+import { ArrowRight, Menu, X } from 'lucide-react'
+import { useEffect, useRef, useState } from 'react'
+import { Link, NavLink, useLocation } from 'react-router-dom'
+import { navigation } from '@/data/navigation'
+import { BrandMark } from '@/components/ui/brand-mark'
 
 export function SiteHeader() {
-  const [open, setOpen] = useState(false);
-  const location = useLocation();
-  const menuButtonRef = useRef<HTMLButtonElement>(null);
+  const [open, setOpen] = useState(false)
+  const location = useLocation()
+  const menuButtonRef = useRef<HTMLButtonElement>(null)
 
-  useEffect(() => setOpen(false), [location.pathname]);
+  useEffect(() => setOpen(false), [location.pathname])
   useEffect(() => {
-    document.body.classList.toggle("nav-open", open);
-    return () => document.body.classList.remove("nav-open");
-  }, [open]);
+    document.body.classList.toggle('nav-open', open)
+    return () => document.body.classList.remove('nav-open')
+  }, [open])
   useEffect(() => {
-    if (!open) return;
+    if (!open) return
 
     const closeOnEscape = (event: KeyboardEvent) => {
-      if (event.key !== "Escape") return;
-      setOpen(false);
-      menuButtonRef.current?.focus();
-    };
+      if (event.key !== 'Escape') return
+      setOpen(false)
+      menuButtonRef.current?.focus()
+    }
 
-    window.addEventListener("keydown", closeOnEscape);
-    return () => window.removeEventListener("keydown", closeOnEscape);
-  }, [open]);
+    window.addEventListener('keydown', closeOnEscape)
+    return () => window.removeEventListener('keydown', closeOnEscape)
+  }, [open])
 
   return (
     <header className="site-header">
@@ -35,7 +35,7 @@ export function SiteHeader() {
           <NavLink to="/" end>
             Home
           </NavLink>
-          {navigation.map((item) => (
+          {navigation.map(item => (
             <NavLink key={item.to} to={item.to}>
               {item.label}
             </NavLink>
@@ -51,20 +51,20 @@ export function SiteHeader() {
           onClick={() => setOpen(!open)}
           aria-expanded={open}
           aria-controls="mobile-menu"
-          aria-label={open ? "Tutup navigasi" : "Buka navigasi"}
+          aria-label={open ? 'Tutup navigasi' : 'Buka navigasi'}
         >
           {open ? <X /> : <Menu />}
         </button>
       </div>
       <div
         id="mobile-menu"
-        className={`mobile-menu ${open ? "is-open" : ""}`}
+        className={`mobile-menu ${open ? 'is-open' : ''}`}
         aria-hidden={!open}
         inert={!open}
       >
         <nav aria-label="Navigasi mobile">
           <NavLink to="/">Home</NavLink>
-          {navigation.map((item) => (
+          {navigation.map(item => (
             <NavLink key={item.to} to={item.to}>
               {item.label}
             </NavLink>
@@ -75,5 +75,5 @@ export function SiteHeader() {
         </Link>
       </div>
     </header>
-  );
+  )
 }

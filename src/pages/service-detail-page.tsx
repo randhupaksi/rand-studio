@@ -1,22 +1,22 @@
-import { ArrowLeft, Check } from "lucide-react";
-import { Link, useParams } from "react-router-dom";
-import { ButtonLink } from "@/components/ui/button-link";
-import { NotFoundPage } from "@/pages/not-found-page";
-import { services } from "@/data/services";
+import { ArrowLeft, Check } from 'lucide-react'
+import { Link, useParams } from 'react-router-dom'
+import { ButtonLink } from '@/components/ui/button-link'
+import { NotFoundPage } from '@/pages/not-found-page'
+import { services } from '@/data/services'
 
 const accentClass = {
-  lime: "service-detail-page--lime",
-  violet: "service-detail-page--violet",
-  blue: "service-detail-page--blue",
-  coral: "service-detail-page--coral",
-  pink: "service-detail-page--pink",
-} as const;
+  lime: 'service-detail-page--lime',
+  violet: 'service-detail-page--violet',
+  blue: 'service-detail-page--blue',
+  coral: 'service-detail-page--coral',
+  pink: 'service-detail-page--pink',
+} as const
 
 export function ServiceDetailPage() {
-  const { serviceSlug } = useParams();
-  const service = services.find((item) => item.slug === serviceSlug);
+  const { serviceSlug } = useParams()
+  const service = services.find(item => item.slug === serviceSlug)
 
-  if (!service) return <NotFoundPage />;
+  if (!service) return <NotFoundPage />
 
   return (
     <div className={`service-detail-page ${accentClass[service.accent]}`}>
@@ -51,7 +51,11 @@ export function ServiceDetailPage() {
         </aside>
 
         <div className="service-detail-content">
-          <section className="service-detail-block" id="service-scope" aria-labelledby="service-scope-title">
+          <section
+            className="service-detail-block"
+            id="service-scope"
+            aria-labelledby="service-scope-title"
+          >
             <header className="service-detail-block__heading">
               <p className="eyebrow">01 / Ruang lingkup</p>
               <h2 id="service-scope-title">Yang dikerjakan</h2>
@@ -68,7 +72,11 @@ export function ServiceDetailPage() {
             </ul>
           </section>
 
-          <section className="service-detail-block" id="service-process" aria-labelledby="service-process-title">
+          <section
+            className="service-detail-block"
+            id="service-process"
+            aria-labelledby="service-process-title"
+          >
             <header className="service-detail-block__heading">
               <p className="eyebrow">02 / Proses</p>
               <h2 id="service-process-title">Tahapan kerja</h2>
@@ -84,14 +92,20 @@ export function ServiceDetailPage() {
             </ol>
           </section>
 
-          <section className="service-detail-block" id="service-preparation" aria-labelledby="service-preparation-title">
+          <section
+            className="service-detail-block"
+            id="service-preparation"
+            aria-labelledby="service-preparation-title"
+          >
             <header className="service-detail-block__heading">
               <p className="eyebrow">03 / Persiapan &amp; ketentuan</p>
               <h2 id="service-preparation-title">Sebelum mulai</h2>
             </header>
             <div className="service-detail-preparation__content">
               <ul>
-                {service.preparation.map((item) => <li key={item}>{item}</li>)}
+                {service.preparation.map(item => (
+                  <li key={item}>{item}</li>
+                ))}
               </ul>
               <aside>
                 <span>Batas layanan</span>
@@ -103,12 +117,14 @@ export function ServiceDetailPage() {
           <div className="service-detail-next-step">
             <div>
               <span className="eyebrow">Langkah berikutnya</span>
-              <p>Ceritakan konteksmu agar cakupan dan kebutuhan project bisa dibahas dengan jelas.</p>
+              <p>
+                Ceritakan konteksmu agar cakupan dan kebutuhan project bisa dibahas dengan jelas.
+              </p>
             </div>
             <ButtonLink to="/brief">Isi brief singkat</ButtonLink>
           </div>
         </div>
       </section>
     </div>
-  );
+  )
 }
