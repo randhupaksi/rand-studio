@@ -6,6 +6,8 @@ Before substantial analysis or implementation, read the active machine's DevBrai
 
 The user's latest explicit request takes precedence over preferences here; platform and safety rules remain highest priority. Inspect `git status` before editing, preserve unrelated worktree changes, and keep the task scoped to `rand-studio` unless the user explicitly expands it. Do not stage, commit, or push unless explicitly requested. Do not edit the sibling `rand-dev` repository as part of a RandStudio task.
 
+For detailed architecture, service/brief contracts, design, and operations guidance, use [docs/INDEX.md](docs/INDEX.md). This file remains the authoritative operating contract if guidance overlaps.
+
 Treat source code as authoritative when prose docs disagree. Make the smallest complete change that solves the requested problem; avoid unrelated cleanup, broad reformatting, redesign, dependency churn, and speculative improvements. Never claim a check or visual review that was not performed.
 
 ## Product identity and business context

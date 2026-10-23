@@ -2,6 +2,10 @@
 
 RandStudio is the public website for Randhu's independent digital studio. It presents website and design services, the studio's working principles, selected process proof, FAQs, and a project brief experience.
 
+## Documentation
+
+Contributor documentation is mapped in [docs/INDEX.md](docs/INDEX.md). It covers route architecture, business and brief boundaries, the design system, and the local/CI delivery workflow.
+
 The business is positioned around clear website direction and delivery, not just implementation. Current service offers are template setup, custom websites, website strategy, source handover, and maintenance. The site intentionally avoids invented client results, guarantees, and pricing.
 
 ## Routes
