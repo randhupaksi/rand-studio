@@ -26,14 +26,11 @@
   letter-spacing: -0.03em;
 }
 .brand-mark {
+  display: block;
+  flex: 0 0 auto;
   width: 2.25rem;
   height: 2.25rem;
-  display: grid;
-  place-items: center;
-  border-radius: 50%;
-  color: var(--ink);
-  background: var(--lime);
-  font: 700 0.78rem/1 var(--sans);
+  object-fit: contain;
 }
 .desktop-nav {
   display: flex;
